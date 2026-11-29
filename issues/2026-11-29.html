@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>杠杆新规落地，政策底能否扛住获利盘｜2026-11-29 A股复盘</title>
+<meta name="description" content="杠杆新规落地，政策底能否扛住获利盘">
+<style>/* ---------------------------------------------------------------
+   A股复盘期刊 · 编辑部风格
+   原则：白底、细线、衬线标题、无卡片无阴影无彩色标签
+   --------------------------------------------------------------- */
+:root{
+  --ink:#111110;
+  --body:#26251f;
+  --muted:#8b887f;
+  --hair:#e4e1da;
+  --hair2:#c9c5bb;
+  --up:#b02a1e;
+  --down:#166b45;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:#fff;color:var(--body);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16.5px;line-height:1.95;
+  -webkit-font-smoothing:antialiased;
+  font-feature-settings:"palt" 1;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 26px}
+.serif{font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",Georgia,serif}
+
+/* ---------- 报头 ---------- */
+.masthead{border-bottom:1px solid var(--ink);background:#fff}
+.masthead .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding:15px 0 11px}
+.masthead .brand{font-size:15px;letter-spacing:2px;font-weight:600;color:var(--ink)}
+.masthead .mhmeta{font-size:12px;color:var(--muted);letter-spacing:.6px;white-space:nowrap}
+
+/* ---------- 版面 ---------- */
+.layout{display:grid;grid-template-columns:200px minmax(0,1fr);gap:48px;padding:40px 0 90px}
+@media(max-width:920px){.layout{grid-template-columns:1fr;gap:0;padding-top:26px}}
+
+/* ---------- 目录 ---------- */
+.toc{position:sticky;top:26px;align-self:start;font-size:12px;line-height:1.5}
+.toc .toc-t{font-size:11px;letter-spacing:2px;color:var(--muted);margin-bottom:11px;padding-bottom:8px;border-bottom:1px solid var(--hair)}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc li{margin:0 0 3px}
+.toc a{display:block;padding:5px 0;color:#57544c;transition:color .12s}
+.toc a:hover{color:var(--up)}
+@media(max-width:920px){
+  .toc{position:static;margin-bottom:28px;padding-bottom:18px;border-bottom:1px solid var(--hair)}
+  .toc ol{columns:2;column-gap:22px}
+}
+
+/* ---------- 标题区 ---------- */
+.meta{font-size:12px;color:var(--muted);letter-spacing:1px;margin-bottom:14px}
+h1.hl{
+  font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",Georgia,serif;
+  font-size:31px;line-height:1.45;letter-spacing:.5px;font-weight:700;
+  margin:0 0 14px;color:var(--ink);
+}
+.dek{font-size:15.5px;line-height:1.9;color:#57544c;margin:0 0 30px;padding-bottom:26px;border-bottom:1px solid var(--hair)}
+@media(max-width:640px){h1.hl{font-size:25px}}
+
+/* ---------- 正文 ---------- */
+article{max-width:720px}
+h2{
+  font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",Georgia,serif;
+  font-size:19px;font-weight:700;letter-spacing:.4px;color:var(--ink);
+  margin:52px 0 18px;padding-top:13px;border-top:1px solid var(--ink);
+}
+h3{font-size:16.5px;font-weight:700;color:var(--ink);margin:34px 0 10px;letter-spacing:.2px}
+h4{font-size:15px;font-weight:600;margin:24px 0 8px;color:#3a3730}
+p{margin:0 0 15px;text-align:left}
+strong{font-weight:700;color:#000}
+em{font-style:normal;font-weight:600}
+hr{display:none}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.87em;background:#f4f2ec;padding:1px 5px}
+
+/* 数据来源等说明 */
+blockquote{
+  margin:0 0 34px;padding:0;border:none;color:var(--muted);
+  font-size:12.5px;line-height:1.85;
+}
+blockquote p{margin:0 0 5px;text-align:left}
+blockquote p:last-child{margin:0}
+
+/* 列表：短横线游标 */
+ul,ol{margin:0 0 18px;padding:0;list-style:none}
+li{position:relative;padding-left:1.15em;margin:0 0 10px;line-height:1.85}
+li::before{content:"–";position:absolute;left:0;top:0;color:#b3aea3}
+ol{counter-reset:n}
+ol li{padding-left:1.5em;counter-increment:n}
+ol li::before{content:counter(n) ".";color:var(--muted);font-size:.9em}
+ul ul,ol ul,ul ol{margin:9px 0 0}
+
+/* 表格：无边框无斑马，报纸数据表 */
+.tbl{overflow-x:auto;margin:20px 0 28px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.72;font-variant-numeric:tabular-nums}
+thead th{
+  border-bottom:1.5px solid var(--ink);padding:0 10px 8px;text-align:left;
+  font-weight:600;font-size:12px;letter-spacing:.4px;color:#3a3730;white-space:nowrap;
+}
+thead th:first-child,td:first-child{padding-left:0}
+tbody td{padding:10px 10px 10px 10px;border-bottom:1px solid var(--hair);vertical-align:top}
+tbody tr:last-child td{border-bottom:1px solid var(--hair2)}
+td:first-child{font-weight:600;color:var(--ink);white-space:nowrap}
+tbody tr:hover{background:#fcfbf8}
+
+/* 涨跌色 */
+.up{color:var(--up)}
+.down{color:var(--down)}
+.flat{color:var(--muted)}
+
+/* ---------- 翻页 ---------- */
+.pager{display:flex;justify-content:space-between;gap:30px;margin-top:64px;padding-top:18px;border-top:1px solid var(--hair);font-size:13px}
+.pager a{color:#57544c;max-width:46%}
+.pager a:hover{color:var(--up)}
+.pager .dir{display:block;font-size:11px;color:var(--muted);letter-spacing:1.5px;margin-bottom:4px}
+.pager a.next{text-align:right;margin-left:auto}
+
+/* ---------- 页脚 ---------- */
+.foot{border-top:1px solid var(--ink);margin-top:0;padding:16px 0 64px;font-size:11.5px;color:var(--muted);letter-spacing:.3px}
+.foot .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+
+@media print{
+  body{font-size:11pt;line-height:1.7}
+  .toc,.pager,.masthead .mhmeta{display:none}
+  .layout{grid-template-columns:1fr;padding:0}
+  h2{break-after:avoid}
+  .tbl{overflow:visible}
+}
+
+/* ---------- 整行加粗的小标题（报告里的 1./2./3.） ---------- */
+p.k{
+  margin:30px 0 9px;font-size:15.5px;line-height:1.75;
+  letter-spacing:.2px;color:var(--ink);
+}
+p.k strong{font-weight:700}
+
+/* ---------- 市场速览数据栏（正文顶部 · 借鉴终端版速览格，改用报纸数据表做法） ---------- */
+.tape{margin:0 0 40px;border-bottom:1px solid var(--hair2)}
+.tape-h{
+  display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+  font-size:10.5px;letter-spacing:2.5px;color:var(--muted);
+  padding:11px 0 9px;border-top:1px solid var(--ink);border-bottom:1px solid var(--hair);
+}
+.tape-idx{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  margin:0;padding:5px 0 6px;list-style:none;
+}
+.tape-idx li{
+  position:static;margin:0;padding:10px 15px 11px;min-width:0;
+  line-height:1.4;border-left:1px solid var(--hair);
+}
+.tape-idx li::before{content:none}
+.tape-idx li:nth-child(4n+1){border-left:none;padding-left:0}
+.tape-idx li:nth-child(n+5){border-top:1px solid var(--hair)}
+.tape-idx .tnm{display:block;font-size:11px;color:var(--muted);letter-spacing:.4px;margin-bottom:2px}
+.tape-idx .tvl{
+  font-size:18px;font-weight:600;color:var(--ink);
+  font-variant-numeric:tabular-nums;letter-spacing:-.2px;margin-right:7px;
+}
+.tape-idx .tch{font-size:12.5px;font-weight:600;font-variant-numeric:tabular-nums}
+.tape-idx .tn{
+  display:block;font-size:10.5px;color:var(--muted);line-height:1.5;margin-top:4px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.tape-mood{
+  display:flex;flex-wrap:wrap;margin:0;padding:11px 0 12px;list-style:none;
+  border-top:1px solid var(--hair);font-size:12px;
+}
+.tape-mood li{position:static;margin:0;padding:0 14px;line-height:1.7;white-space:nowrap}
+.tape-mood li::before{content:none}
+.tape-mood li:first-child{padding-left:0}
+.tape-mood li+li{border-left:1px solid var(--hair)}
+.tape-mood .tk{color:var(--muted);margin-right:7px;letter-spacing:.5px}
+.tape-mood b{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+@media(max-width:760px){
+  .tape-idx{grid-template-columns:repeat(2,1fr);padding:3px 0 4px}
+  .tape-idx li{padding:9px 13px 10px}
+  .tape-idx li:nth-child(4n+1){border-left:1px solid var(--hair);padding-left:13px}
+  .tape-idx li:nth-child(2n+1){border-left:none;padding-left:0}
+  .tape-idx li:nth-child(n+3){border-top:1px solid var(--hair)}
+  .tape-idx li:nth-child(-n+2){border-top:none}
+  .tape-idx .tvl{font-size:16.5px}
+  .tape-mood{font-size:11.5px}
+  .tape-mood li{padding:0 11px}
+  .tape-mood li:first-child{padding-left:0}
+}
+@media print{.tape{break-inside:avoid}}
+
+/* 情绪行：涨跌家数着色 + 量能环比小注 */
+.tape-mood b.up{color:var(--up)}
+.tape-mood b.down{color:var(--down)}
+.tape-mood .tsub{font-style:normal;font-size:10.5px;color:var(--muted);margin-left:6px;letter-spacing:0}
+
+/* 文末：数据来源与口径 */
+.source-notes{margin:56px 0 0;padding-top:15px;border-top:1px solid var(--hair)}
+.source-notes blockquote{margin:0;font-size:11.5px;line-height:1.85;color:var(--muted)}
+.source-notes blockquote p{margin:0 0 4px}
+.source-notes blockquote p:last-child{margin:0}
+.source-notes+.pager{margin-top:34px}
+
+</style>
+</head><body>
+<header class="masthead"><div class="wrap">
+  <a class="brand" href="../index.html">A股每日复盘</a>
+  <div class="mhmeta">2026-11-29 · 周日 · 第 064 期</div>
+</div></header>
+<div class="wrap"><div class="layout">
+<nav class="toc"><div class="toc-t">目 录</div><ol><li><a href="#sec0">〇、交易日判定</a></li><li><a href="#sec1">一、核心结论</a></li><li><a href="#sec2">二、核心指数表现</a></li><li><a href="#sec3">三、市场情绪与量能</a></li><li><a href="#sec4">四、短线连板梯队</a></li><li><a href="#sec5">五、题材涨跌分析</a></li><li><a href="#sec6">六、风险提示</a></li><li><a href="#sec7">七、外围观察</a></li><li><a href="#sec8">八、下一交易日关注清单</a></li></ol></nav>
+<article>
+  <div class="meta">2026年11月29日　周日</div>
+  <h1 class="hl">杠杆新规落地，政策底能否扛住获利盘</h1>
+  
+
+<h2 id="sec0">〇、交易日判定（三步一致）</h2>
+<div class="tbl"><table><thead><tr><th>步骤</th><th>核验项</th><th>结果</th></tr></thead><tbody><tr><td>1. 统一交易日历</td><td>2026-11-29 上交所市场状态</td><td><strong>休市（周末休市）</strong>；11-30 开市</td></tr><tr><td>2. 行情「交易状态」字段</td><td>上证指数 000001.SH / 沪深300 000300.SH</td><td>11-29、11-28「未开盘」，交易状态「已休市」</td></tr><tr><td>3. 最新有效日期</td><td>上证 / 沪深300 行情表最新有数据日</td><td><strong>2026-11-27</strong>（上一交易日，上证收 3606.49 / <span class="up">+3.73%</span>，沪深300 收 4063.06 / <span class="up">+4.17%</span>）</td></tr></tbody></table></div>
+<p>✅ 三步一致：<strong>今天（周日）A 股休市，无盘面数据可复盘。</strong> 下一交易日 <strong>2026-11-30（周一）开市</strong>（日历已确认「开市」）。</p>
+<h2 id="sec1">一、核心结论</h2>
+<ul><li><strong>今日休市，无当日资金、领涨 / 领跌板块、主线判定。</strong> 以下为上一交易日（11-27）收盘锚点，仅供衔接，非今日行情。</li><li><strong>上一交易日定性（11-27）</strong>：国常会"类平准基金"表态叠加存储超级周期业绩兑现，在科创50 跌透的位置触发年内最强反攻——红盘率 96%、成交重回 2 万亿（放量 6824 亿）、半导体 +233 亿领衔三周期资金全面转正、连板梯队首次与算力主线部分共振；但两融 2 日连降、美 10Y 回升至 4.93%，属政策 + 产业双底共振的修复第一波，不是趋势反转确认。</li><li><strong>周日版最大增量：融资保证金新规明天（11-30）正式实施。</strong> 11/22 经证监会批准，沪深北交易所将融资买入最低保证金比例由 100% 下调至 <strong>80%</strong>，理论增量资金近 <strong>4000 亿元</strong>，且<strong>存量合约同样适用</strong>（无需先了结再重开）。这是周一开盘最可被市场感知的变量，直接利好券商、两融标的与科技成长弹性品种。<strong>但必须把"规则生效"与"余额回升"分开</strong>——实际融资规模仍受担保证券折算率、账户负债约束，新规到两融数据真实增长有时滞，别把一条规则解读成资金必然进场。</li><li><strong>周末外围："反攻顺风"没变，但新增两条风险线。</strong> 美股 11-27 三大指数全线上涨（纳指 <span class="up">+2.31%</span>、费半 <span class="up">+4.69%</span>、金龙 <span class="up">+3.02%</span>），对周一 A 股算力 / 存储链是情绪与估值双重支撑；但按纪律看利率锚——10Y 美债回升至 <strong>4.93%</strong>、30Y 稳在 <strong>5.3% 上方多年高位</strong>、CME 12 月加息概率升至 <strong>98.9%</strong>，成长股估值压力未解。周末新增两条 risk-off 信号：①<strong>霍尔木兹海峡油轮触雷起火</strong>（11/28 夜间），油价地缘溢价短期难消；②<strong>比特币跌破 6 万美元</strong>、24 小时约 10 万人爆仓 4.12 亿美元、11 月累跌约 23%——高波动风险资产在去杠杆。反弹与抛压同场。</li><li><strong>周末政策链条完整，但"政策底 ≠ 单边上涨"。</strong> 顶层定调（国常会"三个首次"）→ 部门落实（证监会五项举措 + 央行《金融稳定报告》）→ <strong>交易端明日生效（融资保证金 80%）</strong> → 产品供给扩容（23 只 ETF 获批 + 首批场外股债恒定比例基金下周上报）。机构（中信建投、东财陈果）判为"重要政策底"、最悲观资金面负反馈时刻已过；国信证券按岁末年初历史规律看"跨年行情"。但政策底解决的是下行有边界的托底问题，不承诺指数从当前位置单边上行，<strong>周一关键在量能与分化，不在开盘涨跌</strong>。</li><li>常规「领涨 / 领跌板块、连板梯队、题材涨跌」模块仅在交易日盘后产出，今日不臆造。</li></ul>
+<h2 id="sec2">二、核心指数表现（无当日数据，列最近有效交易日 11-27 收盘作锚点）</h2>
+<blockquote><p>以下均为 <strong>2026-11-27（周五）收盘</strong>，非 11-29 数据。</p></blockquote>
+<div class="tbl"><table><thead><tr><th>指数</th><th>11-27 收盘</th><th>单日涨跌</th><th>本周累计</th><th>备注</th></tr></thead><tbody><tr><td>上证指数</td><td>3606.49</td><td><strong><span class="up">+3.73%</span></strong></td><td><span class="up">+2.06%</span></td><td>收全天高点附近，重返 3600 点</td></tr><tr><td>深证成指</td><td>10814.02</td><td><strong><span class="up">+7.24%</span></strong></td><td><span class="up">+5.44%</span></td><td>收于全天最高</td></tr><tr><td>创业板指</td><td>2443.96</td><td><strong><span class="up">+11.61%</span></strong></td><td><span class="up">+10.48%</span></td><td>近两年最大单日涨幅</td></tr><tr><td>科创50</td><td>1346.25</td><td><strong><span class="up">+15.07%</span></strong></td><td><span class="up">+9.35%</span></td><td>全场最强，半导体重仓直接受益，年内转正</td></tr><tr><td>沪深300</td><td>4063.06</td><td><strong><span class="up">+4.17%</span></strong></td><td>—</td><td>权重跟涨但明显落后</td></tr><tr><td>北证50</td><td>851.79</td><td><strong><span class="up">+13.20%</span></strong></td><td><span class="up">+12.09%</span></td><td>小盘弹性，本周领跑</td></tr><tr><td>中证500</td><td>6313.63</td><td><strong><span class="up">+7.68%</span></strong></td><td>—</td><td>中盘普涨</td></tr><tr><td>中证1000</td><td>5982.91</td><td><strong><span class="up">+8.15%</span></strong></td><td>—</td><td>收于全天最高点</td></tr><tr><td>上证50</td><td>2834.68</td><td><strong><span class="up">+2.94%</span></strong></td><td>—</td><td>主要指数最弱，银行拖累</td></tr></tbody></table></div>
+<p><strong>判读</strong>：按涨幅排序是科创50(15.07%) &gt; 北证50(13.20%) &gt; 创业板(11.61%) &gt; 中证1000(8.15%) &gt; 中证500(7.68%) &gt; 深成(7.24%) &gt; 沪深300(4.17%) &gt; 上证(3.73%) &gt; 上证50(2.94%)——<strong>久期越长、前期跌幅越深的资产弹得越高</strong>。深成、创业板、中证1000、科创50 都收在全天最高附近，是承接型上涨而非尾盘派发。万得全A 本周 <span class="up">+4.42%</span>、全周主力净流入 1163.87 亿元、4690 家上涨（占比 84%）。周一的关键不是"涨不涨"，而是<strong>这种成长风格的承接能否在高开后延续、成交能否守住 2 万亿</strong>。</p>
+<h2 id="sec3">三、市场情绪与量能（无当日数据，列 11-27 锚点）</h2>
+<blockquote><p>以下均为 <strong>2026-11-27（周五）</strong> 数据，非 11-29 数据。</p></blockquote>
+<ul><li><strong>广度（11-27）</strong>：涨 5382 / 跌 181 / 平 18 / 停牌 5，红盘率 <strong>96%</strong>（过去一年仅 18% 的交易日达到这一热度区间）。本周 4690 家上涨（11 月次高周），创业板、科创板上涨家数占比 94.26%、93.86%（均为 11 月单周最高）。</li><li><strong>涨跌停（11-27）</strong>：涨停 439 家 vs 跌停 1 家；涨超 5% 约 3878 家 vs 跌超 5% 仅 12 家（<strong>300 倍以上差</strong>）。东财涨停池 419 家、炸板池 40 家，炸板率约 8.7%（前一日 30%）。</li><li><strong>量能（11-27）</strong>：两市成交 <strong>19997.94 亿</strong>（约 2.02 万亿），较前一日 <strong>放量 6824.17 亿</strong>（<span class="up">+52%</span>），一举扭转连续两日缩量。<strong>隐忧</strong>：融资余额 20985.92 亿、日环比 <span class="down">-0.74%</span> 且 2 日连降，杠杆资金在这波上涨中<strong>没有加仓</strong>——这也是为何周一融资保证金新规值得跟踪：它能把"在场旁观"的杠杆资金转化为潜在增量，但需要数据验证而非消息想象。</li><li><strong>题材持续性（11-27 收盘状态，供周一衔接验证）</strong>：</li><li>半导体存储 / HBM——启动第 5 天、<strong>主升第 1 天</strong>，半导体 <strong>183/183 全红</strong>、存储器 194/194、先进封装 186/186，主力 +233.02 亿且当日 / 5 日 / 20 日三周期首次同时转正；前排中芯 <span class="up">+15.38%</span>、寒武纪 <span class="up">+18.68%</span>、中微 <span class="up">+20%</span>，<strong>前排带后排完全成立</strong>。周末美股存储股爆发是外部"确认"而非新驱动，A 股国产算力 / 半导体设备的内生催化才是持续性主变量。周一验证第 2 天是否高位滞涨。</li><li>CPO / 光通信——第 5 天，中际旭创 <span class="up">+19.98%</span>（成交 333.97 亿）、新易盛 <span class="up">+20%</span>，通信设备 86/86 全红、主力 +156.99 亿；机构中军全力回补，20 日资金虽转正但幅度有限。</li><li>华为昇腾 / 国产算力——<strong>第 1 天</strong>，政策直接点火，常山北明 2 板封 4.25 亿、拓维信息 2 板封 2.48 亿，IT服务 121/123 红，是当日唯一"政策—题材—连板"完整闭环方向。周一验证能否走出第 2 天分歧。</li><li>渔业 / 水产——高标第 13 天，<strong>11-27 正式杀跌</strong>：东方海洋 <span class="down">-9.01%</span>（换手 49.82%）、好当家 <span class="down">-4.04%</span>，前排带不动后排后前排自己杀跌，题材周期结束。</li><li>银行 / 红利——连续 2 天失血，国有大行 <span class="down">-2.14%</span>（0/6）、股份行 <span class="down">-1.56%</span>（0/9），防御资产被明确抛售，高低切换干净；本周红利指数 <span class="down">-1.12%</span>，与成长"跷跷板"明显。</li></ul>
+<h2 id="sec4">四、短线连板梯队（无当日数据，列 11-27 锚点）</h2>
+<blockquote><p>以下为 <strong>2026-11-27（周五）</strong> 数据，非 11-29 数据；周一梯队需待 15:00 后重新统计。</p></blockquote>
+<ul><li>11-27 涨停 419 家（东财池）中连板 29 只：6 板 1 / 4 板 3 / 3 板 3 / 2 板 22，其余首板 390 只。</li><li>最高板克来机电 6 板，但封单仅 <strong>0.08 亿</strong>、换手 23.8%；4 板天圣制药炸 8 次、换手 46.0%——<strong>旧题材高标封板质量差</strong>。</li><li><strong>与主线共振的中位板封单极厚</strong>：常山北明 2 板封 4.25 亿、证通电子 3 板 2.97 亿、拓维信息 2 板 2.48 亿——资金愿为"算力 + 华为链"接力付溢价，对旧题材高标只做套利。连板梯队<strong>首次与主线部分共振</strong>，但最高板仍是机器人独苗、与算力主线未完全重合。</li><li>负反馈：跌停池 0 家、炸板率仅 8.7%，赚钱效应回到阶段高位。周一在融资新规落地 + 高位板连续加速的背景下，需重点提防冲高兑现与断板大面。</li></ul>
+<h2 id="sec5">五、题材涨跌分析（休市日不产出当日领涨 / 领跌 3 个）</h2>
+<p>今日休市，<strong>无当日板块涨跌与代表个股</strong>，不编造。11-27 收盘的领涨方向（半导体存储 / CPO 光通信 / 华为算力）与领跌方向（渔业水产 / 银行红利 / 煤炭白电饮料乳品）已在上文第三、四节作锚点说明，周一需以 11-30 盘后数据重新判定。</p>
+<h2 id="sec6">六、风险提示</h2>
+<p><strong>今日无。</strong>（休市日无当日领涨股，退市 / ST 风险核对项不适用。）</p>
+<p>按固定规则说明：本栏目仅在交易日核对<strong>当日领涨股</strong>中是否含 ①简称带 ST / <em>ST、②股价低于 2 元（面值退市敏感带）、③公告存在立案调查 / 重整 / 净资产为负 / 连续亏损等情形。休市日无领涨股，故不列示、不凑数。上一交易日（11-27）曾筛出 </em>ST瑞茂（600180，0.74 元、连续 11 日低于 1 元、面值退市倒计时、逾期 62.74 亿）、山鹰国际（600567，1.11 元 2 板、面值敏感 + 实控人立案 + 前三季亏 11.43 亿）、<em>ST皇庭（000056，1.91 元、净资产 -26.45 亿、连亏六年）、ST合纵（300477，1.94 元、立案 + 预重整 + 三年亏 21.69 亿）、</em>ST天喻（300205，3.71 元、处罚落地 + 撤销 \*ST 未获准 + 无实控人）、全筑股份（603030，3.16 元、4 板 / 9 天 7 板 + 质押 77.64% + 重整留债）等，周一如再现低价 / ST 个股领涨，按当日盘面与公告重新逐只核对，不臆断、不凑数。</p>
+<h2 id="sec7">七、外围观察（周日更新：明日新规落地 + 周末增量消息）</h2>
+<h3>1. 美股与外围（11-27 周五收盘，周末无新交易，T+1 口径）</h3>
+<div class="tbl"><table><thead><tr><th>指数</th><th>收盘</th><th>单日涨跌</th><th>本周累计</th><th>关键位</th></tr></thead><tbody><tr><td>道琼斯</td><td>50774.94</td><td><span class="up">+1.18%</span></td><td><strong><span class="up">+5.46%</span></strong></td><td>2022/10 来最大单周涨幅</td></tr><tr><td>标普500</td><td>7297.49</td><td><span class="up">+1.60%</span></td><td><strong><span class="up">+5.60%</span></strong></td><td>2025/4 来最大单周涨幅</td></tr><tr><td>纳斯达克</td><td>24129.50</td><td><span class="up">+2.31%</span></td><td><strong><span class="up">+6.68%</span></strong></td><td>2026/4 来最大单周涨幅</td></tr><tr><td>费城半导体</td><td>9186.71</td><td><strong><span class="up">+4.69%</span></strong></td><td><strong>超 <span class="up">+9%</span></strong></td><td>30 只成分全涨</td></tr></tbody></table></div>
+<ul><li><strong>结构：修复而非趋势普涨。</strong> 存储与光通信领涨——闪迪 <span class="up">+15.96%</span>（7 月来最大单日涨幅）、美光 <span class="up">+7.60%</span>、SK海力士 <span class="up">+7.52%</span>、Coherent <span class="up">+14%</span>、Lumentum 近 <span class="up">+8%</span>；<strong>英伟达仅 <span class="up">+0.80%</span></strong>，反弹力度最弱。VIX 跌超 10% 至 23.87，但仍高于 17.6 的长期中位数。金龙指数 <span class="up">+3.02%</span>（奇富 <span class="up">+13%</span>、金山云 <span class="up">+7%</span>）。</li><li><strong>判读（按纪律）</strong>：美股周五夜的走势是对 A 股已有产业逻辑（存储涨价 + AI 资本开支）的<strong>外部"确认"，不是新增驱动</strong>。摩根大通周末补充：费半自高点回落约 40%，跌幅已超金融危机以来历次下行周期，但库存、产能、交货周期、长协定价四项指标均未示警，判断<strong>半导体上行周期可延续至 2028 年</strong>——深度回调或已过度反映悲观预期。</li></ul>
+<h3>2. 利率锚与风险资产（成长股估值锚，按纪律看 30Y 而非 10Y）</h3>
+<ul><li><strong>10Y 美债 4.93%</strong>（周五 +6~8bp）、<strong>30Y 稳在 5.3% 上方多年高位</strong>、2Y 4.71%；美元指数升至 104 附近，有望创 2024 年来最长月度连涨。<strong>股债跷跷板明显，风险偏好回升削弱避险买盘，但长端利率没松=长久期成长股估值压力未解除。</strong></li><li><strong>CME 12 月加息 25bp 概率升至 98.9%</strong>（维持不变仅 1.1%）；隔夜指数互换显示到明年 3 月两次加息概率 100%。杰富瑞认为 12 月会议或是本轮"鹰派顶点"。美联储自 11/28 起进入议息前静默期至 12/9 决议，下周市场只能靠数据定价。</li><li><strong>新增 risk-off 信号</strong>：①<strong>霍尔木兹海峡油轮触雷起火</strong>——伊朗海军称 11/28 夜间三艘关闭导航的油轮进入海峡以东限制区，一艘触雷起火并失去航行能力，航道风险再起，油价地缘溢价短期难消；②<strong>比特币跌破 6 万美元</strong>（约 5.9 万）、以太坊跌超 4%，24 小时约 10.08 万人爆仓、金额 4.12 亿美元（多单占比超 80%），美国现货比特币 ETF 连续 8 日净流出、11 月累跌约 23%——机构资金流出叠加杠杆出清。</li></ul>
+<h3>3. 周末增量消息（11-28 晚至 11-29 新披露 / 发酵，与周六版差异化）</h3>
+<ul><li><strong>融资保证金新规明日实施（最直接影响）</strong>：11/22 公告、11/30 生效，比例 100%→80%、存量合约同样适用，理论增量近 4000 亿。属逆周期调节，多家券商已做好实施准备。<strong>注意"规则空间 ≠ 余额增长"，实际取决于折算率与账户负债约束。</strong></li><li><strong>23 只 ETF 集中获批（11-27）</strong>：10 只科创创业半导体 ETF、7 只沪深港算力 ETF、6 只中证航运 ETF，周二受理、当周批复，单批数量为近期之最；三条跟踪指数均为首次发行场内产品。直接利好半导体 / 算力主题的资金供给。</li><li><strong>首批场外股债恒定比例指数基金进入落地流程</strong>：以股票 + 债券指数为底层、定期再平衡（涨时减股、跌时增股）形成逆向调节力量；下周证监会组织首批基金公司上报，优先面向中小基金公司。为保险 / 理财长钱提供标准化配置工具。</li><li><strong>重要指数调样名单公布</strong>（被动资金扰动需盯）：上证50 调入中国巨石、宝丰能源、长飞光纤、拓荆科技、源杰科技，调出中国联通、中航沈飞、山西汾酒、华电新能、邮储银行；科创50 调入燕东微、华峰测控、仕佳光子、西安奕材、<strong>长鑫科技</strong>，调出石头科技、思特威、翱捷科技、天合光能、九号公司；创业板50 调入国瓷材料、太辰光、江丰电子、铜冠铜箔、国际复材。<strong>12/11 收市后生效</strong>，深证成指、创业板指、深证100 等于 <strong>12/14 生效</strong>——生效日前后被动调仓与前置博弈波动加大。</li><li><strong>国资委专业化整合</strong>：中央企业对业务重叠、产能过剩、低价竞争的板块要坚决合并精简，通过并购补技术短板、缩短创新周期（对"反内卷"与央企重组主题是政策指引）。</li><li><strong>监管动态</strong>：上交所本周对 207 起拉抬打压、虚假申报等异常交易采取自律措施，对全球芯片 LOF 等高溢价基金重点监控；江苏证监局就华达科技"忽悠式增持"（承诺 1.5~3 亿、实际不足 7000 万）要求整改。题材炒作的合规成本上升。</li><li><strong>机构周末观点</strong>：中信证券——短期超跌反弹、科技弹性更大，中期"行业分散、聚焦龙头"；中信建投 / 东财陈果——国常会是"重要政策底"，最悲观资金面负反馈时刻已过；国信证券——按岁末年初规律（Wind全A 区间最大涨幅均值 24.5%、平均持续 42 个交易日）本轮有望演变为<strong>跨年行情</strong>；摩根大通——2027 年 A 股建议均衡配置、杠铃策略，增长端聚焦估值合理的国内 AI 供应链与医疗创新。</li><li><strong>其他</strong>：11/29 11:53 长征六号丙成功发射中科卫星 12/13 星等 4 颗卫星；花旗伦敦子公司被曝风险加权资产低估约 350 亿美元（大型银行内控再受审视）。</li></ul>
+<h3>4. 大宗商品与亚太</h3>
+<ul><li>COMEX 黄金 <strong>3681.10 美元/盎司（<span class="up">+2.44%</span>，周涨约 4.71%）</strong>、白银 43.985（<span class="up">+5.35%</span>，周涨超 3%）——<strong>与 11/20 那周"黄金遭变现抛售"相反，避险与再通胀交易同步回归</strong>。</li><li>布伦特原油 95.44（周五 <span class="down">-1.17%</span>，但<strong>本周累涨约 3%</strong>，11 月首个周涨）、WTI 83.08（<span class="down">-0.72%</span>）；OPEC+ 原则同意 2027Q1 维持产量目标不变；叠加霍尔木兹地缘风险，油价下方有支撑。</li><li>港股 11-27 恒指 <span class="up">+2.11%</span> 报 22694.77、恒生科技 <span class="up">+6.45%</span>、南向净买入超 45 亿港元。</li></ul>
+<h3>5. 下周宏观日历（均为北京时间，美联储静默期）</h3>
+<div class="tbl"><table><thead><tr><th>时间</th><th>事件</th><th>关注点</th></tr></thead><tbody><tr><td><strong>周一 11-30</strong></td><td><strong>中国 11 月官方 PMI</strong>（9:30）；融资保证金新规生效</td><td>国内基本面开局 + 交易端规则落地，双重验证</td></tr><tr><td>周二 12-01</td><td>美国 10 月 JOLTS 职位空缺；11 月 ISM 制造业 PMI</td><td>为非农打前站</td></tr><tr><td>周三 12-02</td><td>欧元区 11 月 CPI 初值；美国 ADP 就业；李强"1+10"对话会</td><td>欧央行（2.50%）偏鹰预期验证</td></tr><tr><td>周四 12-03</td><td>美国初请失业金；11 月 ISM 服务业 PMI</td><td>服务业是通胀黏性主因</td></tr><tr><td><strong>周五 12-04</strong></td><td><strong>美国 11 月非农</strong>（预期新增 9 万、失业率 4.1%，北京 21:30）；Salesforce / Snowflake 财报</td><td><strong>下周最大变量</strong>：决定 12/9 FOMC 的近端证据</td></tr><tr><td>12-08~09</td><td>美联储 FOMC 议息（12/9 决议 + 点阵图，北京 12/10 03:00）</td><td>关键不在是否加息（已定价 98.9%），而在路径与措辞</td></tr><tr><td>12-10</td><td>美国 11 月 CPI（前值同比 3.7%）</td><td>议息后 18.5 小时发布</td></tr><tr><td>12-11 / 12-14</td><td>A 股重要指数调样生效（沪系 12/11、深系 12/14）</td><td>被动调仓 + 前置博弈波动</td></tr></tbody></table></div>
+<ul><li><strong>尾部提示</strong>：12/23 美国 Q3 GDP 终值 + 11 月 PCE 同日叠加年末流动性收缩，波动风险高。</li></ul>
+<h2 id="sec8">八、下一交易日（11-30 周一）关注清单</h2>
+<p>以下为<strong>观察项与条件判断，非买卖建议</strong>，全部待周一盘后数据验证：</p>
+<ol><li><strong>融资保证金新规落地——第一道验证</strong>：80% 新规 + 存量合约适用，理论上释放近 4000 亿空间。看<strong>券商板块与两融标的</strong>是否有情绪催化，更看<strong>后续两融余额是否真实转为净增</strong>（11-27 仍 2 日连降）。规则生效 ≠ 资金进场，别用消息替代数据。</li><li><strong>反攻能否延续——量能与分化</strong>：11-27 是承接型上涨（各大指数收全天最高）。周一重点看<strong>高开后 30 分钟的承接</strong>与<strong>成交能否守住 2 万亿</strong>；若冲高回落且放量，说明 11-27 是单日情绪脉冲；若缩量回踩不破实体一半，反攻结构才算站住。</li><li><strong>外围配合度</strong>：美股周五反弹 + 金龙 <span class="up">+3.02%</span> 给顺风，摩根大通看半导体上行至 2028 年提供产业支撑；但 10Y 美债 4.93%、30Y 5.3% 上方、加息定价 98.9%、比特币去杠杆、霍尔木兹地缘——<strong>顺风与风险同场，别只看隔夜涨跌</strong>。</li><li><strong>存储超级周期第 2 天</strong>：11-27 半导体 +233 亿三周期首次同时转正、183/183 全零分化。周一验证是否出现高位滞涨、前排（中芯 / 寒武纪 / 中微）带不动后排、或 20cm 票开板。美股存储爆发是"确认"不是新驱动，<strong>内生看国产算力芯片与半导体设备进展</strong>。</li><li><strong>华为昇腾 / 国产算力第 2 天</strong>：唯一"政策—题材—连板"闭环方向，看常山北明、拓维信息等 2 板能否晋级、封单是否维持；若中位板大面积炸板，说明政策脉冲是一日游。</li><li><strong>连板梯队与主线共振度</strong>：11-27 连板 29 只、最高 6 板但封单仅 0.08 亿。看中位算力板封单厚度能否维持、最高板是否切换至算力主线；高位加速后防冲高兑现与断板大面。</li><li><strong>中国 11 月 PMI（周一 9:30）</strong>：与 1-10 月工业利润 <span class="up">+16%</span> 共同验证基本面，影响顺周期与"反内卷"方向定价。</li><li><strong>产品供给与被动调仓</strong>：23 只 ETF 获批、场外股债恒定比例基金下周上报，关注半导体 / 算力主题资金供给；12/11、12/14 指数调样前，调入调出标的（长鑫科技、拓荆科技、源杰科技、太辰光等）有前置博弈。</li><li><strong>风格判断——别猜单边，盯高低切换</strong>：11-27 是"抛防御、灌成长"的干净切换，银行红利连续 2 天失血、本周红利 <span class="down">-1.12%</span>。周一若成长滞涨、红利回补，说明资金在做再平衡而非趋势进攻。政策底明确但不是指数连涨承诺。</li><li><strong>利率锚与风险核对</strong>：30Y 美债 5.3% 上方、12/4 非农是最大变量；周一若出现低价 / ST 个股领涨，按固定规则逐一核对面值退市敏感带与公告风险，不凑数、不臆断。</li></ol>
+<blockquote><p><strong>免责声明</strong>：以上内容基于公开数据和量化分析，仅供参考，不构成投资建议。市场有风险，投资需谨慎。任何投资决策应结合个人风险承受能力、资金状况和投资目标独立判断，必要时咨询持牌专业机构。过往表现不预示未来收益。</p></blockquote>
+<p><em>数据来源与口径：交易日判定——neodata 统一交易日历（SH 2026-11-29 周末休市 / 11-30 开市）、统一行情查询（上证 000001.SH 与沪深300 000300.SH 11-29、11-28 未开盘、11-27 收盘 3606.49 / 4063.06）；上一交易日 A 股指数 / 情绪 / 连板锚点——本系列 2026-11-27 复盘（东财涨停池、changedist、westock 行业资金）；外围行情、周末消息与下周日历——domain_search 多源检索（券商中国 11-29、每日经济新闻 11-29、新华财经 11-29、腾讯新闻 11-29、东方财富 11-29、同花顺 11-29、新浪财经 11-29、全球金融早报 11-29、36氪 11-29、申万宏源非银周报 11-29、westock quote）。美股为 T+1 口径，2026-11-27 收盘对应北京时间 11-28 凌晨；30Y 美债以 5.3% 上方多年高位、10Y 以 11-27 收盘 4.93% 为准；研报 / 媒体引用为二手来源，需核实原文。休市日不产出当日板块、连板、题材等盘面数据。</em></p>
+<div class="source-notes"><blockquote><p>定时任务 15:15 触发。按「交易日判定三步流程」核验：<strong>今日非交易日</strong>，产出休市版（外围观察 + 下一交易日清单），<strong>不编造任何当日 A 股涨跌 / 板块 / 连板数据</strong>。文中所有 A 股数字均为最近有效交易日 <strong>2026-11-27（周五）</strong> 收盘，已明确标注，不可读作今日数据。今日为周日，消息面重点在<strong>明日（11-30）正式实施的融资保证金 80% 新规</strong>、<strong>周末新增的 ETF 获批 / 指数调样 / 地缘风险</strong>，以及<strong>下周宏观日历（中国 PMI + 美国非农 + FOMC）</strong>；美股周末无新交易，外围数据仍为 11-27 收盘。</p></blockquote></div>
+<div class="pager"><a class="prev" href="2026-11-28.html"><span class="dir">上一期</span>11-28　周末休市</a></div>
+</article>
+</div></div>
+<footer class="foot"><div class="wrap">
+  <span>数据口径：沪深A股全市场 · 红涨绿跌 · 收盘数据</span>
+  <span>每日收盘后自动生成</span>
+</div></footer>
+</body></html>
