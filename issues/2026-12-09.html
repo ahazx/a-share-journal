@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日是缩量普跌的第 2 天，指数微跌掩盖了个股大面积杀跌｜2026-12-09 A股复盘</title>
+<meta name="description" content="今日是缩量普跌的第 2 天，指数微跌掩盖了个股大面积杀跌">
+<style>/* ---------------------------------------------------------------
+   A股复盘期刊 · 编辑部风格
+   原则：白底、细线、衬线标题、无卡片无阴影无彩色标签
+   --------------------------------------------------------------- */
+:root{
+  --ink:#111110;
+  --body:#26251f;
+  --muted:#8b887f;
+  --hair:#e4e1da;
+  --hair2:#c9c5bb;
+  --up:#b02a1e;
+  --down:#166b45;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:#fff;color:var(--body);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16.5px;line-height:1.95;
+  -webkit-font-smoothing:antialiased;
+  font-feature-settings:"palt" 1;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 26px}
+.serif{font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",Georgia,serif}
+
+/* ---------- 报头 ---------- */
+.masthead{border-bottom:1px solid var(--ink);background:#fff}
+.masthead .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding:15px 0 11px}
+.masthead .brand{font-size:15px;letter-spacing:2px;font-weight:600;color:var(--ink)}
+.masthead .mhmeta{font-size:12px;color:var(--muted);letter-spacing:.6px;white-space:nowrap}
+
+/* ---------- 版面 ---------- */
+.layout{display:grid;grid-template-columns:200px minmax(0,1fr);gap:48px;padding:40px 0 90px}
+@media(max-width:920px){.layout{grid-template-columns:1fr;gap:0;padding-top:26px}}
+
+/* ---------- 目录 ---------- */
+.toc{position:sticky;top:26px;align-self:start;font-size:12px;line-height:1.5}
+.toc .toc-t{font-size:11px;letter-spacing:2px;color:var(--muted);margin-bottom:11px;padding-bottom:8px;border-bottom:1px solid var(--hair)}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc li{margin:0 0 3px}
+.toc a{display:block;padding:5px 0;color:#57544c;transition:color .12s}
+.toc a:hover{color:var(--up)}
+@media(max-width:920px){
+  .toc{position:static;margin-bottom:28px;padding-bottom:18px;border-bottom:1px solid var(--hair)}
+  .toc ol{columns:2;column-gap:22px}
+}
+
+/* ---------- 标题区 ---------- */
+.meta{font-size:12px;color:var(--muted);letter-spacing:1px;margin-bottom:14px}
+h1.hl{
+  font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",Georgia,serif;
+  font-size:31px;line-height:1.45;letter-spacing:.5px;font-weight:700;
+  margin:0 0 14px;color:var(--ink);
+}
+.dek{font-size:15.5px;line-height:1.9;color:#57544c;margin:0 0 30px;padding-bottom:26px;border-bottom:1px solid var(--hair)}
+@media(max-width:640px){h1.hl{font-size:25px}}
+
+/* ---------- 正文 ---------- */
+article{max-width:720px}
+h2{
+  font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",Georgia,serif;
+  font-size:19px;font-weight:700;letter-spacing:.4px;color:var(--ink);
+  margin:52px 0 18px;padding-top:13px;border-top:1px solid var(--ink);
+}
+h3{font-size:16.5px;font-weight:700;color:var(--ink);margin:34px 0 10px;letter-spacing:.2px}
+h4{font-size:15px;font-weight:600;margin:24px 0 8px;color:#3a3730}
+p{margin:0 0 15px;text-align:left}
+strong{font-weight:700;color:#000}
+em{font-style:normal;font-weight:600}
+hr{display:none}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.87em;background:#f4f2ec;padding:1px 5px}
+
+/* 数据来源等说明 */
+blockquote{
+  margin:0 0 34px;padding:0;border:none;color:var(--muted);
+  font-size:12.5px;line-height:1.85;
+}
+blockquote p{margin:0 0 5px;text-align:left}
+blockquote p:last-child{margin:0}
+
+/* 列表：短横线游标 */
+ul,ol{margin:0 0 18px;padding:0;list-style:none}
+li{position:relative;padding-left:1.15em;margin:0 0 10px;line-height:1.85}
+li::before{content:"–";position:absolute;left:0;top:0;color:#b3aea3}
+ol{counter-reset:n}
+ol li{padding-left:1.5em;counter-increment:n}
+ol li::before{content:counter(n) ".";color:var(--muted);font-size:.9em}
+ul ul,ol ul,ul ol{margin:9px 0 0}
+
+/* 表格：无边框无斑马，报纸数据表 */
+.tbl{overflow-x:auto;margin:20px 0 28px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.72;font-variant-numeric:tabular-nums}
+thead th{
+  border-bottom:1.5px solid var(--ink);padding:0 10px 8px;text-align:left;
+  font-weight:600;font-size:12px;letter-spacing:.4px;color:#3a3730;white-space:nowrap;
+}
+thead th:first-child,td:first-child{padding-left:0}
+tbody td{padding:10px 10px 10px 10px;border-bottom:1px solid var(--hair);vertical-align:top}
+tbody tr:last-child td{border-bottom:1px solid var(--hair2)}
+td:first-child{font-weight:600;color:var(--ink);white-space:nowrap}
+tbody tr:hover{background:#fcfbf8}
+
+/* 涨跌色 */
+.up{color:var(--up)}
+.down{color:var(--down)}
+.flat{color:var(--muted)}
+
+/* ---------- 翻页 ---------- */
+.pager{display:flex;justify-content:space-between;gap:30px;margin-top:64px;padding-top:18px;border-top:1px solid var(--hair);font-size:13px}
+.pager a{color:#57544c;max-width:46%}
+.pager a:hover{color:var(--up)}
+.pager .dir{display:block;font-size:11px;color:var(--muted);letter-spacing:1.5px;margin-bottom:4px}
+.pager a.next{text-align:right;margin-left:auto}
+
+/* ---------- 页脚 ---------- */
+.foot{border-top:1px solid var(--ink);margin-top:0;padding:16px 0 64px;font-size:11.5px;color:var(--muted);letter-spacing:.3px}
+.foot .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+
+@media print{
+  body{font-size:11pt;line-height:1.7}
+  .toc,.pager,.masthead .mhmeta{display:none}
+  .layout{grid-template-columns:1fr;padding:0}
+  h2{break-after:avoid}
+  .tbl{overflow:visible}
+}
+
+/* ---------- 整行加粗的小标题（报告里的 1./2./3.） ---------- */
+p.k{
+  margin:30px 0 9px;font-size:15.5px;line-height:1.75;
+  letter-spacing:.2px;color:var(--ink);
+}
+p.k strong{font-weight:700}
+
+/* ---------- 市场速览数据栏（正文顶部 · 借鉴终端版速览格，改用报纸数据表做法） ---------- */
+.tape{margin:0 0 40px;border-bottom:1px solid var(--hair2)}
+.tape-h{
+  display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+  font-size:10.5px;letter-spacing:2.5px;color:var(--muted);
+  padding:11px 0 9px;border-top:1px solid var(--ink);border-bottom:1px solid var(--hair);
+}
+.tape-idx{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  margin:0;padding:5px 0 6px;list-style:none;
+}
+.tape-idx li{
+  position:static;margin:0;padding:10px 15px 11px;min-width:0;
+  line-height:1.4;border-left:1px solid var(--hair);
+}
+.tape-idx li::before{content:none}
+.tape-idx li:nth-child(4n+1){border-left:none;padding-left:0}
+.tape-idx li:nth-child(n+5){border-top:1px solid var(--hair)}
+.tape-idx .tnm{display:block;font-size:11px;color:var(--muted);letter-spacing:.4px;margin-bottom:2px}
+.tape-idx .tvl{
+  font-size:18px;font-weight:600;color:var(--ink);
+  font-variant-numeric:tabular-nums;letter-spacing:-.2px;margin-right:7px;
+}
+.tape-idx .tch{font-size:12.5px;font-weight:600;font-variant-numeric:tabular-nums}
+.tape-idx .tn{
+  display:block;font-size:10.5px;color:var(--muted);line-height:1.5;margin-top:4px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.tape-mood{
+  display:flex;flex-wrap:wrap;margin:0;padding:11px 0 12px;list-style:none;
+  border-top:1px solid var(--hair);font-size:12px;
+}
+.tape-mood li{position:static;margin:0;padding:0 14px;line-height:1.7;white-space:nowrap}
+.tape-mood li::before{content:none}
+.tape-mood li:first-child{padding-left:0}
+.tape-mood li+li{border-left:1px solid var(--hair)}
+.tape-mood .tk{color:var(--muted);margin-right:7px;letter-spacing:.5px}
+.tape-mood b{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+@media(max-width:760px){
+  .tape-idx{grid-template-columns:repeat(2,1fr);padding:3px 0 4px}
+  .tape-idx li{padding:9px 13px 10px}
+  .tape-idx li:nth-child(4n+1){border-left:1px solid var(--hair);padding-left:13px}
+  .tape-idx li:nth-child(2n+1){border-left:none;padding-left:0}
+  .tape-idx li:nth-child(n+3){border-top:1px solid var(--hair)}
+  .tape-idx li:nth-child(-n+2){border-top:none}
+  .tape-idx .tvl{font-size:16.5px}
+  .tape-mood{font-size:11.5px}
+  .tape-mood li{padding:0 11px}
+  .tape-mood li:first-child{padding-left:0}
+}
+@media print{.tape{break-inside:avoid}}
+
+/* 情绪行：涨跌家数着色 + 量能环比小注 */
+.tape-mood b.up{color:var(--up)}
+.tape-mood b.down{color:var(--down)}
+.tape-mood .tsub{font-style:normal;font-size:10.5px;color:var(--muted);margin-left:6px;letter-spacing:0}
+
+/* 文末：数据来源与口径 */
+.source-notes{margin:56px 0 0;padding-top:15px;border-top:1px solid var(--hair)}
+.source-notes blockquote{margin:0;font-size:11.5px;line-height:1.85;color:var(--muted)}
+.source-notes blockquote p{margin:0 0 4px}
+.source-notes blockquote p:last-child{margin:0}
+.source-notes+.pager{margin-top:34px}
+
+</style>
+</head><body>
+<header class="masthead"><div class="wrap">
+  <a class="brand" href="../index.html">A股每日复盘</a>
+  <div class="mhmeta">2026-12-09 · 周三 · 第 074 期</div>
+</div></header>
+<div class="wrap"><div class="layout">
+<nav class="toc"><div class="toc-t">目 录</div><ol><li><a href="#sec0">一、核心结论</a></li><li><a href="#sec1">二、核心指数表现</a></li><li><a href="#sec2">三、市场情绪与量能</a></li><li><a href="#sec3">四、短线连板梯队</a></li><li><a href="#sec4">五、题材涨跌分析</a></li><li><a href="#sec5">六、风险提示</a></li></ol></nav>
+<article>
+  <div class="meta">2026年12月9日　周三</div>
+  <h1 class="hl">今日是缩量普跌的第 2 天，指数微跌掩盖了个股大面积杀跌</h1>
+  
+<section class="tape"><div class="tape-h"><span>市 场 速 览</span><span>2026-12-09 收盘 · 沪深A股</span></div><ul class="tape-mood"><li><span class="tk">上涨</span><b class="up">1024</b></li><li><span class="tk">下跌</span><b class="down">4463</b></li><li><span class="tk">涨停</span><b>56</b></li><li><span class="tk">跌停</span><b>13</b></li><li><span class="tk">成交额</span><b>1.42 万亿</b><i class="tsub">缩量 1359 亿</i></li></ul></section>
+<p>数据源：东方财富涨跌统计/涨停池/跌停池/炸板池、新浪财经全A快照与行业概念板块（收盘定稿）、腾讯自选股指数行情；题材连续性取 11-27 至 12-08 历史期刊复盘记录；催化与公告事实引中国证券报、上海证券报、证券时报、财联社、中证网、经济参考报等公开报道原文要点。所有涨跌幅均为 12-09 收盘值。</p>
+<h2 id="sec0">一、核心结论</h2>
+<p class="k">今日是缩量普跌的第 2 天，指数微跌掩盖了个股大面积杀跌；量子科技/后量子密码是唯一有高度的进攻线，但已出现"后排推不动前排"的松动。</p>
+<p>上证 <span class="down">-0.12%</span>、深成 <span class="down">-0.94%</span>、创业板 <span class="down">-1.35%</span>、科创50 逆势 <span class="up">+1.09%</span>、沪深300 <span class="down">-0.45%</span>、北证50 <span class="down">-1.20%</span>。全市场 1024 涨 / 4463 跌，红盘率仅 18.3%（昨日 93%，一日反转）。沪深两市成交 14218.22 亿（1.42 万亿），较昨日 15577.41 亿缩量 1359 亿。收盘价测算涨停 56 / 跌停 13；东财池口径涨停 52 / 跌停 6 / 炸板 22，封板率 70.3%（昨日 81.2%）。</p>
+<p>领涨方向（新浪行业口径）：陶瓷行业 <span class="up">+2.96%</span>、酒店旅游 <span class="up">+0.83%</span>、酿酒行业 <span class="up">+0.69%</span>；概念端信息安全 <span class="up">+4.13%</span>、奢侈品 <span class="up">+1.08%</span>、可燃冰 <span class="up">+1.04%</span>。领跌方向：造纸 <span class="down">-2.37%</span>、家具 <span class="down">-2.26%</span>、供水供气 <span class="down">-2.24%</span>、商业百货 <span class="down">-2.19%</span>、纺织 <span class="down">-2.10%</span>；概念端水域改革 <span class="down">-2.87%</span>、生物育种 <span class="down">-2.75%</span>、鸿蒙 <span class="down">-2.28%</span>、华为概念 <span class="down">-2.20%</span>。</p>
+<p><strong>主线判定：量子科技/后量子密码（信息安全）延续第 7 个交易日，是最强也是唯一的主线，但龙头电科网安 5 连板当天开板 5 次、封单从昨日 1.22 亿降至 0.68 亿，后排格尔软件 <span class="up">+5.67%</span>、三未信安 <span class="up">+5.53%</span> 只跟涨幅不跟高度——后排推不动前排。</strong> 昨日三线共振的军工航天、贵金属、机器人今日全线退潮：爱乐达 <span class="down">-3.24%</span>、航天电子 <span class="down">-0.74%</span>、赤峰黄金 <span class="down">-0.74%</span>、湖南黄金 <span class="down">-1.83%</span>，只有机器人靠宁波东力 2 板撑住局部。旅游酒店是第 3 天脉冲，但内部已撕裂（西安饮食 3 板 vs 黑芝麻 <span class="down">-5.80%</span>、獐子岛 <span class="down">-6.10%</span>）。零售、农业是今日主要杀跌区，家家悦 <span class="down">-8.85%</span>、国芳集团 <span class="down">-8.78%</span>、南宁百货 <span class="down">-6.83%</span>。</p>
+<p>定性：<strong>缩量普跌 + 单一题材抱团收紧，不是普涨行情的延续。</strong> 指数失真于权重与科创局部，赚钱效应集中在极少数前排，接力盘正在收缩。</p>
+<h2 id="sec1">二、核心指数表现</h2>
+<div class="tbl"><table><thead><tr><th>指数</th><th>收盘</th><th>涨跌点</th><th>涨跌幅</th><th>成交额</th><th>振幅</th></tr></thead><tbody><tr><td>上证指数</td><td>3635.07</td><td>-4.52</td><td><span class="down">-0.12%</span></td><td>6859.17亿</td><td>0.84%</td></tr><tr><td>深证成指</td><td>10667.45</td><td>-100.73</td><td><span class="down">-0.94%</span></td><td>7359.05亿</td><td>1.40%</td></tr><tr><td>创业板指</td><td>2304.29</td><td>-31.55</td><td><span class="down">-1.35%</span></td><td>3247.61亿</td><td>2.01%</td></tr><tr><td>科创50</td><td>1381.00</td><td>+14.84</td><td><span class="up">+1.09%</span></td><td>997.50亿</td><td>3.09%</td></tr><tr><td>沪深300</td><td>3995.85</td><td>-17.99</td><td><span class="down">-0.45%</span></td><td>3628.30亿</td><td>0.58%</td></tr><tr><td>北证50</td><td>815.79</td><td>-9.91</td><td><span class="down">-1.20%</span></td><td>95.23亿</td><td>2.61%</td></tr></tbody></table></div>
+<p>沪深两市合计成交 1.42 万亿，较昨日缩量 1359 亿；沪深京三市约 1.43 万亿。科创50 是唯一红盘指数，涨的是量子密码/芯片链权重，不是成长风格全面回归——创业板 <span class="down">-1.35%</span>、北证50 <span class="down">-1.20%</span> 说明小微盘才是今日失血主体。上证指数靠权重护盘只跌 0.12%，与 4463 只个股下跌形成明显背离。</p>
+<h2 id="sec2">三、市场情绪与量能</h2>
+<p><strong>广度</strong>：全A 5582 只，上涨 1024 / 下跌 4463 / 平盘 95，红盘率 18.3%（昨日 93%）。涨幅 &gt;7% 有 92 只、5~7% 有 52 只；跌幅 &gt;7% 有 45 只、-5~<span class="down">-7%</span> 有 117 只。跌超 5% 家数是涨超 5% 家数的 1.17 倍，尾部风险明显放大。</p>
+<p><strong>涨跌停对比</strong>：收盘价测算涨停 56 家 / 跌停 13 家（含 ST 与 20cm）；东财池口径涨停 52 / 跌停 6 / 炸板 22，封板率 52/(52+22) = 70.3%，较昨日 81.2% 下降 10.9 个百分点。</p>
+<p><strong>昨日涨停今日表现（赚钱效应转负）</strong>：12-08 涨停池 108 只，今日平均 <span class="up">+0.87%</span>，但 48 涨 / 59 跌，23 只跌超 3%。最弱：瑞芯微 <span class="down">-9.07%</span>、百洋股份 <span class="down">-7.09%</span>、南宁百货 <span class="down">-6.83%</span>、郑中设计 <span class="down">-6.58%</span>、聚石化学 <span class="down">-6.51%</span>、獐子岛 <span class="down">-6.10%</span>、上海九百 <span class="down">-6.01%</span>、黑芝麻 <span class="down">-5.80%</span>；最强：兆丰股份 <span class="up">+13.94%</span>、卧龙新能 <span class="up">+10.08%</span>、好当家 <span class="up">+10.06%</span>、西安饮食 <span class="up">+10.06%</span>、长虹美菱 <span class="up">+10.05%</span>、电科网安 <span class="up">+10.02%</span>。平均值被少数连板拉高，中位数已转负。</p>
+<h3>题材持续性逐条核对</h3>
+<p class="k">1. 量子科技/后量子密码/信息安全——延续约 7 个交易日（11-27 起），唯一有高度的主线，今日首次出现"后排推不动前排"。</p>
+<ul><li>连续性：12-03 量子计算 <span class="up">+8.84%</span>（18/19 红）→ 12-04 网络安全 <span class="down">-2.60%</span> 冲高回落 → 12-07 后量子密码 <span class="up">+3.66%</span> → 12-08 后量子密码 <span class="up">+2.47%</span>（主力净流出 1.95 亿）→ 12-09 新浪信息安全概念 <span class="up">+4.13%</span>（15 只、成交 148.3 亿，龙头同有科技 <span class="up">+12.02%</span>），腾讯网络安全板块 <span class="up">+0.56%</span>。财联社定性为"量子科技概念逆势走强"。</li><li>龙头：电科网安 5 连板（8 天 6 板，09:34 封板、开板 5 次、封单 0.68 亿）；证券时报载"自 11 月 27 日以来，公司股价在 9 个交易日里 7 次收获涨停，区间累计涨幅 100.27%"。</li><li>前排梯队：吉大正元 2 板、神州信息（区间 5 天 4 板）、大唐电信（区间 6 天 4 板）、星光股份（区间 7 天 4 板）、中国长城、东信和平、大豪科技涨停；飞天诚信 20cm 涨停、同有科技 <span class="up">+12.02%</span>、电科院 <span class="up">+20%</span>。</li><li>后排：格尔软件 <span class="up">+5.67%</span>、三未信安 <span class="up">+5.53%</span>、国芯科技 <span class="up">+2.94%</span>——涨幅跟上了，但没有一只封板，<strong>后排推不动前排的高度</strong>；网络安全板块整体仅 <span class="up">+0.56%</span>，也没有扩散成全面行情。</li><li>高位滞涨：电科网安开板 5 次、封单从昨日 1.22 亿降至 0.68 亿，是龙头松动的直接证据。</li><li>杀跌：本线内无明显杀跌，但基本面证伪风险在累积——中证网载大唐电信公告"抗量子密码芯片相关研发处于预研阶段，尚未实现产品化"、电科网安公告"国内抗量子算法标准尚未正式发布，公司量子信息安全领域的新业务均尚在布局、培育期，目前尚未产生业务收入"；三未信安公告称抗量子密码产品 2026 前三季度收入仅百万级。</li></ul>
+<p class="k">2. 旅游酒店/消费——连涨第 3 天，今日前排仍在、后排已杀跌，内部分裂。</p>
+<ul><li>连续性：12-07 酒店餐饮 <span class="up">+3.81%</span> → 12-08 黄酒 <span class="up">+5.58%</span>（4/4 全红）→ 12-09 新浪酒店旅游行业 <span class="up">+0.83%</span>（35 只，涨幅行业第 2）、酿酒行业 <span class="up">+0.69%</span>。财联社称"旅游酒店概念反复活跃"。</li><li>龙头：西安饮食 3 连板（6 天 4 板，09:25 秒板、0 开板、封单 1.06 亿）；会稽山 3 板但 14:55 才封、封单仅 0.015 亿，<strong>高位滞涨明确</strong>。</li><li>后排：峨眉山A、西藏旅游、华天酒店涨停；好当家盘中 8 次开板、收 <span class="up">+10.06%</span>（在炸板池）；平潭发展、厦门港务涨停属福建本地股，与旅游线有交叉。</li><li>杀跌：黑芝麻 <span class="down">-5.80%</span>、獐子岛 <span class="down">-6.10%</span>、均瑶健康 <span class="down">-4.07%</span>、一鸣食品 <span class="down">-0.46%</span>，昨日涨停的消费后排集体回落。<strong>前排带不动后排</strong>，板块进入了只剩龙头和首板的阶段。</li></ul>
+<p class="k">3. 机器人/物理AI——反弹第 2 天分化，前排松动、后排只有零星首板。</p>
+<ul><li>连续性：12-08 人形机器人 <span class="up">+4.66%</span>、机器人数据采集 <span class="up">+10.00%</span>（反弹第 1 天）→ 12-09 财联社称"人形机器人宁波东力 2 连板，征和工业、华新精科涨停"。</li><li>龙头：宁波东力 2 板（13 天 7 板），但<strong>开板 14 次</strong>为全场最多，封单 0.665 亿；新坐标 3 板（13 天 7 板）开板 3 次、封单仅 0.022 亿。</li><li>后排：征和工业、华新精科、快克智能、伟创电气 <span class="up">+20%</span>、同星科技 <span class="up">+20%</span>、东睦股份涨停——都是首板，没有形成 2 板梯队。<strong>后排推不动前排，前排自己也在反复开板</strong>。</li><li>杀跌：昨日机器人链涨停股中奥精医疗 <span class="down">-5.16%</span>、东方中科 <span class="down">-5.16%</span>，负反馈已出现。</li></ul>
+<p class="k">4. 军工/商业航天、贵金属——反弹第 2 天即熄火，一日游确认。</p>
+<ul><li>12-08 航天装备 <span class="up">+7.81%</span>、贵金属 <span class="up">+6.52%</span>，今日飞机制造行业 <span class="down">-1.96%</span>（行业倒数第 3）。爱乐达 <span class="down">-3.24%</span>、航天电子 <span class="down">-0.74%</span>、智明达 <span class="down">-1.69%</span>；四川黄金 <span class="up">+1.28%</span>、招金黄金 <span class="up">+3.00%</span>，但赤峰黄金 <span class="down">-0.74%</span>、湖南黄金 <span class="down">-1.83%</span>、山金国际 <span class="down">-0.58%</span>。</li><li>涨停池里军工电子只剩奥普光电 2 板（军工线并未形成梯队）。<strong>前排带不动后排，后排已经开始杀跌</strong>，昨日"三线共振"里两条当日证伪。</li></ul>
+<p><strong>5. 杀跌与负反馈</strong>：跌停 13 只（全口径），东财池内 6 只为青海春天、四通股份、德龙汇能、宏达高科、保龄宝、深圳华强（封单 2.65 亿，全场最大）。炸板 22 只：金帝股份开板 12 次收 <span class="up">+9.89%</span>、鹿山新材（10 天 5 板）开板 9 次收 <span class="up">+8.50%</span>、荣联科技（14 天 7 板）开板 2 次收 <span class="up">+3.58%</span>、天元智能开 2 次收 <span class="up">+1.65%</span>、兰石重装（5 天 3 板）收 <span class="up">+0.99%</span>。<strong>高位区间股批量炸板，是今日最明确的负反馈信号。</strong></p>
+<h2 id="sec3">四、短线连板梯队</h2>
+<p class="k">高度：最高 5 连板（电科网安）；2 板及以上共 14 家（昨日 13 家）。</p>
+<div class="tbl"><table><thead><tr><th>高度</th><th>个股</th><th>区间高度</th><th>封板时间</th><th>开板次数</th><th>封单</th><th>质量判断</th></tr></thead><tbody><tr><td>5板</td><td>电科网安</td><td>8天6板</td><td>09:34</td><td>5</td><td>0.68亿</td><td>高度最高但反复开板、封单较昨日腰斩</td></tr><tr><td>4板</td><td>长虹美菱</td><td>4天4板</td><td>09:25</td><td>5</td><td>0.41亿</td><td>秒板但开板 5 次，松动</td></tr><tr><td>3板</td><td>西安饮食</td><td>6天4板</td><td>09:25</td><td>0</td><td>1.06亿</td><td>早盘秒板、零开板，今日质量最好</td></tr><tr><td>3板</td><td>新坐标</td><td>13天7板</td><td>09:57</td><td>3</td><td>0.022亿</td><td>封单极薄，高位随时补跌</td></tr><tr><td>3板</td><td>会稽山</td><td>3天3板</td><td>14:55</td><td>1</td><td>0.015亿</td><td>尾盘板、封单极薄，最弱</td></tr><tr><td>2板</td><td>银宝山新/诚邦股份/奥普光电/鑫科材料/卧龙新能/欧菲光/宁波东力/百傲化学/二六三</td><td>2天2板为主</td><td>09:25~14:17</td><td>0~14</td><td>0.004~1.18亿</td><td>分化明显，宁波东力开 14 次</td></tr></tbody></table></div>
+<p><strong>区间高标</strong>（非连续板）：宁波东力 13 天 7 板（开板 14 次）、新坐标 13 天 7 板、荣联科技 14 天 7 板（炸板收 <span class="up">+3.58%</span>）、鹿山新材 10 天 5 板（炸板收 <span class="up">+8.50%</span>）、东方嘉盛 9 天 4 板、星光股份 7 天 4 板、大唐电信 6 天 4 板、神州信息 5 天 4 板。</p>
+<p><strong>封板质量统计</strong>：52 只涨停中 27 只盘中开板（51.9%，昨日 38.9%）；封单中位数 0.12 亿，26 只封单不足 0.1 亿，仅 8 只超过 1 亿；25 只 10:00 前封板，17 只 13:00 后才封。<strong>结论：家数腰斩、开板率上升、封单 thinning，梯队质量较昨日明显下降。</strong></p>
+<p><strong>负反馈</strong>：炸板 22 只、跌停 13 只（全口径），昨日涨停股 23 只跌超 3%，高位区间股鹿山新材、荣联科技、金帝股份批量炸板。<strong>连板高度从 4 板抬到 5 板，但接力盘质量反而恶化——这是典型的"高度虚高"。</strong></p>
+<h2 id="sec4">五、题材涨跌分析</h2>
+<h3>领涨 3 个</h3>
+<p class="k">1. 信息安全/量子科技（概念 <span class="up">+4.13%</span>，网络安全板块 <span class="up">+0.56%</span>）</p>
+<p>代表股：电科网安 <span class="up">+10.02%</span>（5 连板）、飞天诚信 <span class="up">+19.97%</span>、同有科技 <span class="up">+12.02%</span>、吉大正元 <span class="up">+9.99%</span>、中国长城 <span class="up">+10.02%</span>、东信和平 <span class="up">+10.04%</span>、神州信息 <span class="up">+9.98%</span>、大唐电信 <span class="up">+9.99%</span>。逻辑：Anthropic 宣布禁止用 Claude 开发或改进密码破解方法（涵盖现行标准加密算法、后量子加密算法及安全通信协议）；12-02 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 八家企业联合声明支持加速向 NIST 后量子密码标准迁移；Anthropic 与 OpenAI 12-05 联合声明称自身系统迁移时点提前至 2027 年上半年；新华社报道美国国家安全局正考虑限制 AI 辅助密码技术研究。华泰证券称全球 RSA 体系向 PQC 迁移窗口可能由 2030-2035 年前置至 2027 年。但电科网安、大唐电信、三未信安已分别公告"尚未产生业务收入""尚处预研阶段""收入百万级"——<strong>题材强度远高于业绩兑现度</strong>。</p>
+<p class="k">2. 酒店旅游/酿酒（行业 <span class="up">+0.83%</span> / <span class="up">+0.69%</span>，连涨第 3 天）</p>
+<p>代表股：西安饮食 <span class="up">+10.06%</span>（3 板）、会稽山 <span class="up">+9.99%</span>（3 板）、峨眉山A <span class="up">+9.96%</span>、西藏旅游 <span class="up">+10.03%</span>、华天酒店 <span class="up">+9.97%</span>、好当家 <span class="up">+10.06%</span>（炸板回封）。逻辑：文旅部《旅游强国建设"十五五"规划》催化延续，叠加年末消费旺季预期；但黑芝麻 <span class="down">-5.80%</span>、獐子岛 <span class="down">-6.10%</span>、南宁百货 <span class="down">-6.83%</span>、家家悦 <span class="down">-8.85%</span> 显示资金只做前排，消费不是全面行情。</p>
+<p class="k">3. 陶瓷行业 <span class="up">+2.96%</span>（8 只，成交 16.2 亿）</p>
+<p>代表股：松发股份 <span class="up">+4.43%</span>（行业龙头）、中旗新材 <span class="up">+10.00%</span>。逻辑：行业涨幅第一但只有 8 只成分，属小样本脉冲；中旗新材涨停来自装修建材个股逻辑，松发股份未涨停。<strong>这是"板块第一"里最经不起推敲的一个，不构成主线。</strong></p>
+<h3>领跌 3 个</h3>
+<p class="k">1. 商业百货 <span class="down">-2.19%</span>（93 只，成交 177.1 亿）</p>
+<p>代表股：南宁百货 <span class="down">-6.83%</span>、国芳集团 <span class="down">-8.78%</span>、百大集团走弱、家家悦 <span class="down">-8.85%</span>（一般零售）。逻辑：12-07~12-08 的消费脉冲开始兑现，昨日涨停的零售股今日集中杀跌；资金从消费后排撤离，没有新资金接盘。</p>
+<p class="k">2. 农林牧渔 <span class="down">-1.93%</span>（64 只，成交 198.9 亿）/ 水产品概念 <span class="down">-2.65%</span></p>
+<p>代表股：金健米业 <span class="down">-6.04%</span>、秋乐种业下挫、百洋股份 <span class="down">-7.09%</span>、好当家虽涨停但盘中 8 次开板、獐子岛 <span class="down">-6.10%</span>。逻辑：昨日渔业 <span class="up">+6.31%</span> 的反包容错被证伪，农业板块在区间高位出现集体获利了结，属"反弹第 2 天兑现"。</p>
+<p class="k">3. 造纸行业 <span class="down">-2.37%</span>（24 只，成交 38.6 亿）/ 家具行业 <span class="down">-2.26%</span></p>
+<p>代表股：板块普跌，四通股份跌停（<span class="down">-9.99%</span>，昨日炸板后今日跌停）。逻辑：昨日超跌反弹的顺周期小行业缺乏持续催化，资金回流科技题材后失去承接；造纸、家具、供水供气（<span class="down">-2.24%</span>）三个低热度行业同步走弱，说明今日不是结构性风格切换，而是全面缩量下的无差别减仓。</p>
+<h2 id="sec5">六、风险提示：今日领涨股中的退市风险 / ST 风险核查</h2>
+<p>核查口径：①简称是否含 ST/*ST；②股价是否低于 2 元（面值退市敏感带）；③公开公告是否有立案调查、重整、净资产为负、连续亏损等情形。无据不推测。</p>
+<div class="tbl"><table><thead><tr><th>个股</th><th>代码</th><th>今日表现</th><th>股价</th><th>风险类型</th></tr></thead><tbody><tr><td>ST信安</td><td>688201</td><td><span class="up">+12.40%</span></td><td>8.70元</td><td>ST（其他风险警示）+ 内控否定意见，连续两年将触及退市风险警示</td></tr><tr><td>ST东时</td><td>603377</td><td><span class="up">+10.18%</span></td><td>3.03元</td><td>ST + 连续三年扣非为负 + 净资产转负 + 预重整 + 行政处罚 + 转债违约</td></tr><tr><td>*ST启环</td><td>000826</td><td><span class="up">+10.17%</span></td><td>0.65元</td><td>*ST + 股价&lt;1元面值退市风险 + 净资产为负 + 预重整 + 连续亏损</td></tr><tr><td>*ST京化</td><td>600889</td><td><span class="up">+7.78%</span></td><td>12.19元</td><td>*ST（财务类退市风险警示）：2025 净利为负且营收低于 3 亿元</td></tr><tr><td>*ST九鼎</td><td>600053</td><td><span class="up">+6.63%</span></td><td>6.92元</td><td>*ST + 证监会立案调查 + 2025 营收&lt;3亿且净利为负 + 2026 前三季亏损</td></tr><tr><td>*ST利达</td><td>603828</td><td><span class="up">+6.10%</span></td><td>4.87元</td><td>*ST + 内控连续两年否定意见 + 证监会行政处罚 + 连续亏损</td></tr><tr><td>ST加加</td><td>002650</td><td><span class="up">+5.10%</span></td><td>6.80元</td><td>ST（内控否定意见）+ 关联方资金占用 6724.68 万元未收回</td></tr><tr><td>ST美克</td><td>600337</td><td><span class="up">+4.51%</span></td><td>3.94元</td><td>ST + 连续四年亏损 + 预重整 + 逾期债务 11.94 亿元</td></tr><tr><td>*ST华幸</td><td>600340</td><td><span class="up">+3.91%</span></td><td>1.33元</td><td>*ST + 股价&lt;2元（曾破 1 元）+ 净资产为负 + 法院受理重整 + 连续亏损</td></tr></tbody></table></div>
+<p class="k">逐只事实说明：</p>
+<ul><li><strong>ST信安（688201）</strong>：2026-10-28《关于公司股票被实施其他风险警示的进展公告》原文要点："因 2025 年度内部控制被容诚会计师事务所出具否定意见内部控制审计报告……触及《上海证券交易所科创板股票上市规则（2026年4月修订）》第 12.9.1 条第（三）项……公司股票自 2026 年 4 月 29 日起被实施其他风险警示"；"若公司触及'连续 2 个会计年度的财务报告内部控制被出具无法表示意见或者否定意见的审计报告……'，公司股票存在被上海证券交易所实施退市风险警示的风险"。（来源：中国证券报电子报公告原文、金融界 11-26 公告摘要）</li></ul>
+<ul><li><strong>ST东时（603377）</strong>：风险提示公告原文要点："截至本公告披露日……尚处于预重整阶段，并未收到法院关于进入重整程序的相关法律文书……若法院依法受理申请人对公司的重整申请，公司股票将被实施退市风险警示"；"最近连续三个会计年度扣除非经常性损益前后净利润孰低者均为负值……公司股票自 2026 年 4 月 18 日起被叠加实施其他风险警示"；2026-03-20 收到北京证监局《行政处罚事先告知书》、04-30 收到《行政处罚决定书》，自 03-23 起再叠加其他风险警示。2026 半年报归母净资产 -0.83 亿元、归母净利 -1.96 亿元；"东时转债"已于 2026-04-08 到期且无法兑付本息。（来源：中国金融信息网公告全文、腾讯新闻转述半年报、巨潮公告 PDF）</li></ul>
+<ul><li><strong>*ST启环（000826）</strong>：2026-12-01 异常波动公告原文要点："公司目前处于预重整阶段，公司尚未收到法院关于受理重整申请的相关法律文书……即使法院裁定受理重整申请，后续仍然存在因重整失败而被宣告破产并被实施破产清算的风险"；"公司股票于 2026 年 11 月 30 日收盘价为 0.96 元/股，低于人民币 1 元，公司股票存在可能因股价低于面值被终止上市的风险"；"公司 2025 年度经审计的期末归属于母公司净资产为负值……公司股票交易已被深圳证券交易所于 2026 年 4 月 30 日实施了退市风险警示……同日被叠加实施其他风险警示"。2026 三季报归母净利 -9.31 亿元、归母权益 -32.51 亿元。（来源：上海证券报电子版公告原文、经济参考网）</li></ul>
+<ul><li><strong>*ST京化（600889）</strong>：2026-04-22 公告原文要点："2025 年公司实现营业收入 3.01 亿元……归属于上市公司股东的净利润为 -9994.22 万元……归属于上市公司股东的扣除非经常性损益的净利润为 -1.83 亿元"；触及《股票上市规则》第 9.3.2 条第一款第（一）项，"于 2026 年 4 月 24 日起实施退市风险警示，股票简称由'南京化纤'变更为'＊ST京化'（原文星号前缀）"。注：公司已完成资产重组置出化纤、置入南京工艺，2026 前三季度营收 6.51 亿元、归母净利 1.02 亿元，但<strong>退市风险警示标识尚未撤销</strong>。（来源：证券时报公告转述、每日经济新闻）</li></ul>
+<ul><li><strong>*ST九鼎（600053）</strong>：2026-12-08 异常波动公告原文要点："因公司 2025 年度营业收入低于 3 亿元且净利润为负，股票已于 2026 年 4 月 30 日被上海证券交易所实施退市风险警示……若公司 2026 年度营业收入低于 3 亿元且利润总额、扣非前后净利润三者孰低者为负值，公司股票将在 2026 年年报披露后终止上市"；"2026 年前三季度实现营业收入 1.27 亿元……归属于上市公司股东的净利润 -1.38 亿元"。另 2026-09-18 公告：因 2023 至 2024 年存货及投资性房地产核算不准确、涉嫌信息披露违法违规，收到证监会《立案告知书》。（来源：上海证券报电子版公告原文、中国基金报）</li></ul>
+<ul><li><strong>*ST利达（603828）</strong>：2026-11-28 公告原文要点："连续 2 个会计年度财务报告内部控制被出具否定意见……股票于 2026 年 4 月 29 日起被实施退市风险警示"，公司每月披露一次可能被终止上市的风险提示；公告同时载明 2026 年 3 月公司及原董事长因涉嫌信披违法被证监会立案，9 月 24 日收到江苏证监局《行政处罚决定书》；2026 前三季度营收 6.27 亿元（同比 <span class="down">-47.23%</span>）、归母净利 -0.61 亿元。（来源：证券日报公告版、中国金融信息网；系 12-08 已核查公告，今日未见新增风险公告）</li></ul>
+<ul><li><strong>ST加加（002650）</strong>：2026-03-06 对投服中心质询回复公告原文要点：2023 年度内控审计报告指出"关联方超标准用料 5,118.04 万元……形成关联方资金占用"，中审华会计师事务所"对 2023 年度内部控制出具了否定意见，对 2023 年度财务报告出具了保留意见"，公司因此被实施其他风险警示；6724.68 万元赔偿款截至公告披露仍未收回，宁夏可可美、宁夏玉蜜已资不抵债。2026 半年报显示归母净利 4154.16 万元为正、归母净资产 18.15 亿元为正，<strong>当前无限期退市风险，但 ST 标识未解除</strong>。（来源：上海证券报/证券日报公告原文、巨潮半年报摘要）</li></ul>
+<ul><li><strong>ST美克（600337）</strong>：因连续三个会计年度扣非前后净利润孰低者持续为负、最新年度审计提示持续经营重大不确定性，<strong>自 2026-05-06 起简称变更为"ST美克"</strong>；2022-2025 年归母净利分别亏损 2.89 亿、4.63 亿、8.64 亿、21.04 亿元。2026-07-23 公告原文要点："公司目前处于预重整程序，法院是否裁定受理债权人对公司的重整申请尚存在不确定性……如法院依法裁定受理公司重整申请，公司股票将被叠加实施退市风险警示；如公司重整失败被宣告破产，公司股票将面临被终止上市的风险"；另公告载明到期未偿还有息金融债务及商票合计 11.94 亿元。（来源：上海证券报电子版公告原文、新京报）</li></ul>
+<ul><li><strong>*ST华幸（600340）</strong>：2026-11-26 公告原文要点：廊坊中院裁定受理债权人对公司的重整申请并指定管理人，公司股票自 11-26 起被叠加实施退市风险警示；"由于公司 2025 年度经审计的归属于上市公司股东的净资产为负值，三年连续亏损且会计师事务所出具了包含与持续经营相关的重大不确定性段落的审计意见……股票已被实施退市风险警示及叠加其他风险警示"；"若重整失败被宣告破产，公司股票将面临被终止上市的风险"。另 11-17 公告载明收盘价 0.92 元首次低于 1 元，若连续 20 个交易日低于 1 元可能被终止上市。2026 三季报归母净利 -75.05 亿元、归母权益 -244.86 亿元。（来源：经济参考网、上海证券报公告原文、中国基金报）</li></ul>
+<p class="k">观察项（核查后不构成退市/ST 风险，但业绩与题材背离，仅作提示）：</p>
+<ul><li><strong>星光股份（002076，<span class="up">+9.82%</span>，2.46 元）</strong>：曾为 *ST星光，2026 年已摘帽；2026 三季报营收 3.13 亿元（同比 <span class="up">+85.4%</span>）、归母净利 -1780.88 万元（同比 <span class="down">-656.09%</span>），每股净资产 0.2649 元为正、股价高于 2 元，未触及现行退市/风险警示指标，但属持续亏损下的低价情绪炒作。（来源：中证网公告摘要、东方财富行情数据）</li></ul>
+<ul><li><strong>大唐电信（600198，<span class="up">+9.99%</span>，8.26 元）</strong>：2026-12-05 股票交易风险提示公告原文要点："2026 年前三季度营业收入较去年同期下滑 13.68%，归属于上市公司股东的净利润为 -147,169,990.04 元"；"目前公司抗量子密码芯片相关研发处于预研阶段，尚未实现产品化"。非 ST、股价 8.26 元，无退市/ST 指标，但公司已自行提示业绩与题材双重风险。（来源：中国证券报/上海证券报公告原文、每日经济新闻）</li></ul>
+<ul><li><strong>飞天诚信（300386，<span class="up">+19.97%</span>，14.12 元）</strong>：2026 三季报归母净利 -7684.91 万元（上年同期盈利 1038.13 万元）、归母所有者权益 13.84 亿元为正，营收 4.05 亿元；非 ST、股价 14.12 元，未触及退市/ST 指标，属亏损状态下的题材领涨。（来源：巨潮三季报 PDF、中证网）</li></ul>
+<blockquote><p>以上 9 只是从今日板块领涨股、涨停梯队及涨幅 &gt;5% 名单中按三条标准逐一筛出的结果；另有 *ST八钢（600581，<span class="up">+3.30%</span>，1.88 元）等股价低于 2 元的 ST 股小幅上涨但未进入领涨序列，未逐一展开。未列入者不代表绝对无风险，仅表示本次核查未发现对应事实。</p></blockquote>
+<p><em>报告生成时间：2026-12-09 15:15 后 · 收盘数据定稿</em></p>
+
+<div class="pager"><a class="prev" href="2026-12-08.html"><span class="dir">上一期</span>12-08　今日是缩量普涨的超跌反弹日，不是新主线主升</a></div>
+</article>
+</div></div>
+<footer class="foot"><div class="wrap">
+  <span>数据口径：沪深A股全市场 · 红涨绿跌 · 收盘数据</span>
+  <span>每日收盘后自动生成</span>
+</div></footer>
+</body></html>
