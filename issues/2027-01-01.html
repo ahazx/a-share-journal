@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>元旦：外围四连跌，退市解禁压顶｜2027-01-01 A股复盘</title>
+<meta name="description" content="元旦：外围四连跌，退市解禁压顶">
+<style>/* ---------------------------------------------------------------
+   A股复盘期刊 · 编辑部风格
+   原则：白底、细线、衬线标题、无卡片无阴影无彩色标签
+   --------------------------------------------------------------- */
+:root{
+  --ink:#111110;
+  --body:#26251f;
+  --muted:#8b887f;
+  --hair:#e4e1da;
+  --hair2:#c9c5bb;
+  --up:#b02a1e;
+  --down:#166b45;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:#fff;color:var(--body);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16.5px;line-height:1.95;
+  -webkit-font-smoothing:antialiased;
+  font-feature-settings:"palt" 1;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 26px}
+.serif{font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",Georgia,serif}
+
+/* ---------- 报头 ---------- */
+.masthead{border-bottom:1px solid var(--ink);background:#fff}
+.masthead .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding:15px 0 11px}
+.masthead .brand{font-size:15px;letter-spacing:2px;font-weight:600;color:var(--ink)}
+.masthead .mhmeta{font-size:12px;color:var(--muted);letter-spacing:.6px;white-space:nowrap}
+
+/* ---------- 版面 ---------- */
+.layout{display:grid;grid-template-columns:200px minmax(0,1fr);gap:48px;padding:40px 0 90px}
+@media(max-width:920px){.layout{grid-template-columns:1fr;gap:0;padding-top:26px}}
+
+/* ---------- 目录 ---------- */
+.toc{position:sticky;top:26px;align-self:start;font-size:12px;line-height:1.5}
+.toc .toc-t{font-size:11px;letter-spacing:2px;color:var(--muted);margin-bottom:11px;padding-bottom:8px;border-bottom:1px solid var(--hair)}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc li{margin:0 0 3px}
+.toc a{display:block;padding:5px 0;color:#57544c;transition:color .12s}
+.toc a:hover{color:var(--up)}
+@media(max-width:920px){
+  .toc{position:static;margin-bottom:28px;padding-bottom:18px;border-bottom:1px solid var(--hair)}
+  .toc ol{columns:2;column-gap:22px}
+}
+
+/* ---------- 标题区 ---------- */
+.meta{font-size:12px;color:var(--muted);letter-spacing:1px;margin-bottom:14px}
+h1.hl{
+  font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",Georgia,serif;
+  font-size:31px;line-height:1.45;letter-spacing:.5px;font-weight:700;
+  margin:0 0 14px;color:var(--ink);
+}
+.dek{font-size:15.5px;line-height:1.9;color:#57544c;margin:0 0 30px;padding-bottom:26px;border-bottom:1px solid var(--hair)}
+@media(max-width:640px){h1.hl{font-size:25px}}
+
+/* ---------- 正文 ---------- */
+article{max-width:720px}
+h2{
+  font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",Georgia,serif;
+  font-size:19px;font-weight:700;letter-spacing:.4px;color:var(--ink);
+  margin:52px 0 18px;padding-top:13px;border-top:1px solid var(--ink);
+}
+h3{font-size:16.5px;font-weight:700;color:var(--ink);margin:34px 0 10px;letter-spacing:.2px}
+h4{font-size:15px;font-weight:600;margin:24px 0 8px;color:#3a3730}
+p{margin:0 0 15px;text-align:left}
+strong{font-weight:700;color:#000}
+em{font-style:normal;font-weight:600}
+hr{display:none}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.87em;background:#f4f2ec;padding:1px 5px}
+
+/* 数据来源等说明 */
+blockquote{
+  margin:0 0 34px;padding:0;border:none;color:var(--muted);
+  font-size:12.5px;line-height:1.85;
+}
+blockquote p{margin:0 0 5px;text-align:left}
+blockquote p:last-child{margin:0}
+
+/* 列表：短横线游标 */
+ul,ol{margin:0 0 18px;padding:0;list-style:none}
+li{position:relative;padding-left:1.15em;margin:0 0 10px;line-height:1.85}
+li::before{content:"–";position:absolute;left:0;top:0;color:#b3aea3}
+ol{counter-reset:n}
+ol li{padding-left:1.5em;counter-increment:n}
+ol li::before{content:counter(n) ".";color:var(--muted);font-size:.9em}
+ul ul,ol ul,ul ol{margin:9px 0 0}
+
+/* 表格：无边框无斑马，报纸数据表 */
+.tbl{overflow-x:auto;margin:20px 0 28px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.72;font-variant-numeric:tabular-nums}
+thead th{
+  border-bottom:1.5px solid var(--ink);padding:0 10px 8px;text-align:left;
+  font-weight:600;font-size:12px;letter-spacing:.4px;color:#3a3730;white-space:nowrap;
+}
+thead th:first-child,td:first-child{padding-left:0}
+tbody td{padding:10px 10px 10px 10px;border-bottom:1px solid var(--hair);vertical-align:top}
+tbody tr:last-child td{border-bottom:1px solid var(--hair2)}
+td:first-child{font-weight:600;color:var(--ink);white-space:nowrap}
+tbody tr:hover{background:#fcfbf8}
+
+/* 涨跌色 */
+.up{color:var(--up)}
+.down{color:var(--down)}
+.flat{color:var(--muted)}
+
+/* ---------- 翻页 ---------- */
+.pager{display:flex;justify-content:space-between;gap:30px;margin-top:64px;padding-top:18px;border-top:1px solid var(--hair);font-size:13px}
+.pager a{color:#57544c;max-width:46%}
+.pager a:hover{color:var(--up)}
+.pager .dir{display:block;font-size:11px;color:var(--muted);letter-spacing:1.5px;margin-bottom:4px}
+.pager a.next{text-align:right;margin-left:auto}
+
+/* ---------- 页脚 ---------- */
+.foot{border-top:1px solid var(--ink);margin-top:0;padding:16px 0 64px;font-size:11.5px;color:var(--muted);letter-spacing:.3px}
+.foot .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+
+@media print{
+  body{font-size:11pt;line-height:1.7}
+  .toc,.pager,.masthead .mhmeta{display:none}
+  .layout{grid-template-columns:1fr;padding:0}
+  h2{break-after:avoid}
+  .tbl{overflow:visible}
+}
+
+/* ---------- 整行加粗的小标题（报告里的 1./2./3.） ---------- */
+p.k{
+  margin:30px 0 9px;font-size:15.5px;line-height:1.75;
+  letter-spacing:.2px;color:var(--ink);
+}
+p.k strong{font-weight:700}
+
+/* ---------- 市场速览数据栏（正文顶部 · 借鉴终端版速览格，改用报纸数据表做法） ---------- */
+.tape{margin:0 0 40px;border-bottom:1px solid var(--hair2)}
+.tape-h{
+  display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+  font-size:10.5px;letter-spacing:2.5px;color:var(--muted);
+  padding:11px 0 9px;border-top:1px solid var(--ink);border-bottom:1px solid var(--hair);
+}
+.tape-idx{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  margin:0;padding:5px 0 6px;list-style:none;
+}
+.tape-idx li{
+  position:static;margin:0;padding:10px 15px 11px;min-width:0;
+  line-height:1.4;border-left:1px solid var(--hair);
+}
+.tape-idx li::before{content:none}
+.tape-idx li:nth-child(4n+1){border-left:none;padding-left:0}
+.tape-idx li:nth-child(n+5){border-top:1px solid var(--hair)}
+.tape-idx .tnm{display:block;font-size:11px;color:var(--muted);letter-spacing:.4px;margin-bottom:2px}
+.tape-idx .tvl{
+  font-size:18px;font-weight:600;color:var(--ink);
+  font-variant-numeric:tabular-nums;letter-spacing:-.2px;margin-right:7px;
+}
+.tape-idx .tch{font-size:12.5px;font-weight:600;font-variant-numeric:tabular-nums}
+.tape-idx .tn{
+  display:block;font-size:10.5px;color:var(--muted);line-height:1.5;margin-top:4px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.tape-mood{
+  display:flex;flex-wrap:wrap;margin:0;padding:11px 0 12px;list-style:none;
+  border-top:1px solid var(--hair);font-size:12px;
+}
+.tape-mood li{position:static;margin:0;padding:0 14px;line-height:1.7;white-space:nowrap}
+.tape-mood li::before{content:none}
+.tape-mood li:first-child{padding-left:0}
+.tape-mood li+li{border-left:1px solid var(--hair)}
+.tape-mood .tk{color:var(--muted);margin-right:7px;letter-spacing:.5px}
+.tape-mood b{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+@media(max-width:760px){
+  .tape-idx{grid-template-columns:repeat(2,1fr);padding:3px 0 4px}
+  .tape-idx li{padding:9px 13px 10px}
+  .tape-idx li:nth-child(4n+1){border-left:1px solid var(--hair);padding-left:13px}
+  .tape-idx li:nth-child(2n+1){border-left:none;padding-left:0}
+  .tape-idx li:nth-child(n+3){border-top:1px solid var(--hair)}
+  .tape-idx li:nth-child(-n+2){border-top:none}
+  .tape-idx .tvl{font-size:16.5px}
+  .tape-mood{font-size:11.5px}
+  .tape-mood li{padding:0 11px}
+  .tape-mood li:first-child{padding-left:0}
+}
+@media print{.tape{break-inside:avoid}}
+
+/* 情绪行：涨跌家数着色 + 量能环比小注 */
+.tape-mood b.up{color:var(--up)}
+.tape-mood b.down{color:var(--down)}
+.tape-mood .tsub{font-style:normal;font-size:10.5px;color:var(--muted);margin-left:6px;letter-spacing:0}
+
+/* 文末：数据来源与口径 */
+.source-notes{margin:56px 0 0;padding-top:15px;border-top:1px solid var(--hair)}
+.source-notes blockquote{margin:0;font-size:11.5px;line-height:1.85;color:var(--muted)}
+.source-notes blockquote p{margin:0 0 4px}
+.source-notes blockquote p:last-child{margin:0}
+.source-notes+.pager{margin-top:34px}
+
+</style>
+</head><body>
+<header class="masthead"><div class="wrap">
+  <a class="brand" href="../index.html">A股每日复盘</a>
+  <div class="mhmeta">2027-01-01 · 周五 · 第 097 期</div>
+</div></header>
+<div class="wrap"><div class="layout">
+<nav class="toc"><div class="toc-t">目 录</div><ol><li><a href="#sec0">〇、交易日判定</a></li><li><a href="#sec1">一、核心结论</a></li><li><a href="#sec2">二、核心指数表现</a></li><li><a href="#sec3">三、市场情绪与量能</a></li><li><a href="#sec4">四、短线连板梯队</a></li><li><a href="#sec5">五、题材涨跌分析</a></li><li><a href="#sec6">六、风险提示</a></li><li><a href="#sec7">七、外围观察</a></li><li><a href="#sec8">八、下一交易日关注清单</a></li></ol></nav>
+<article>
+  <div class="meta">2027年1月1日　周五</div>
+  <h1 class="hl">元旦：外围四连跌，退市解禁压顶</h1>
+  
+
+<p>数据源与口径说明：2027-01-01 为周五，沪深北交易所元旦休市（1 月 1 日至 1 月 3 日），无当日盘面数据。本文所有 A 股数字均为上一交易日 2026-12-31（周四）收盘锚点，不是今日行情；外围行情为 12-31 当地收盘，1 月 1 日无新的亚太与欧美收盘。政策与事件引自新华社、央视新闻、国家统计局、上交所、深交所、中国证监会、第一财经、财联社、中国基金报、陆家嘴财经早餐（2027-01-01）、同花顺财经早餐（2027-01-01）、国际金融报；风险事实引自上交所、深交所、东方财富公告原文与公司公告要点。休市日不产出当日领涨/领跌板块、连板梯队与退市风险扫描，相关栏目按规则说明，并给出下一交易日（1 月 4 日周一）验证清单。</p>
+<h2 id="sec0">〇、交易日判定（三步一致）</h2>
+<div class="tbl"><table><thead><tr><th>步骤</th><th>核验项</th><th>结果</th></tr></thead><tbody><tr><td>1</td><td>交易日历</td><td>上交所上证函〔2026〕4229 号、深交所深证会〔2026〕492 号：元旦 1 月 1 日（周五）至 1 月 3 日（周日）休市，1 月 4 日（周一）起照常开市</td></tr><tr><td>2</td><td>行情交易状态</td><td>1 月 1 日无集合竞价、无连续竞价、无收盘价，全市场无当日成交</td></tr><tr><td>3</td><td>最新有效交易日</td><td>2026-12-31（周四），上证收 3610.97 点（<span class="up">+0.76%</span>）、两市成交 13179.59 亿（1.32 万亿）</td></tr></tbody></table></div>
+<p>三步一致：<strong>今天无当日数据可复盘，禁止把 12-31 的涨跌幅、板块、涨停家数当作今日行情。</strong> 下一交易日为 1 月 4 日（周一），2027 年首个交易日。</p>
+<h2 id="sec1">一、核心结论</h2>
+<p>「元旦休市：外围四连跌，退市解禁压顶」</p>
+<p>今日休市，无当日资金表现、领涨/领跌板块与主线判定。以下交代五件事：12-31 收盘锚点、假期外围与政策增量、退市和摘牌的硬进度、1 月 4 日解禁规模、节后第一天的验证点。</p>
+<p><strong>上一交易日锚点（12-31，非今日）：普涨收官，网安涨停潮，铜价点火。</strong> 上涨 4758 只、下跌 711 只、平盘 117 只，红盘率 85.2%；两市成交 13180 亿（1.32 万亿），较前一日放量 606 亿。上证 <span class="up">+0.76%</span> 收 3610.97，深成指 <span class="up">+1.68%</span>，创业板指 <span class="up">+1.45%</span>，科创50 <span class="up">+1.69%</span>，北证50 <span class="up">+2.43%</span>，中证1000 <span class="up">+2.18%</span>。东财池涨停 77 只、跌停 15 只、炸板 18 只，封板率 81.1%，最高 3 板，连板 7 只。网络安全/AI 安全/信创第 9 波全面爆发，美国精炼铜关税驱动工业金属首日点火；银行红利、地产低价面值股、水产餐饮走弱。当日 15 只跌停里 12 只是 1 元附近低价股，普涨没有覆盖退市压力最重的那一头。</p>
+<p>12-31 收盘锚点的个股与方向列举如下，供 1 月 4 日对照，均为上一交易日表现。</p>
+<p>领涨方向：信息安全、国产软件、华为鸿蒙、电子支付、网络安全、信创、数据灾备、有色金属矿采选业、黑色金属矿采选业、智能机器。 网络安全线：天融信、中新赛克、吉大正元、电科数字、紫光股份、三六零、网宿科技、奇安信-U、盛邦安全、英方软件、星环科技-U、国芯科技、邦彦技术、京北方、常山北明。 铜金属线：金诚信、洛阳钼业、西部矿业、盛龙股份、北方铜业、藏格矿业、江西铜业、铜陵有色、紫金矿业。 机器人线：宁波东力、模塑科技、宁波华翔、奥普光电、科远智慧、嵘泰股份。 领跌方向：货币金融服务、餐饮业、渔业、水产品、水域改革、房地产。 退潮侧：交通银行、农业银行、沪农商行、绿地控股、华发股份、福星股份、山鹰国际、荣盛发展、美邦服饰、中公教育、众泰汽车、东方海洋。</p>
+<p><strong>假期外围没有给出顺风。</strong> 美股 12-31 三大指数四连跌，道指 <span class="down">-0.88%</span>、标普500 <span class="down">-0.90%</span>、纳指 <span class="down">-0.96%</span>，费城半导体指数 <span class="down">-1.60%</span>，芯片与光通信走弱；但 2026 年线仍全部收涨，标普 <span class="up">+6.14%</span>、纳指 <span class="up">+5.38%</span>、道指 <span class="up">+3.03%</span>、费半 <span class="up">+31.86%</span>。美国铜关税 1 月 1 日生效，铜矿股逆势大涨，Trekor Metals <span class="up">+24.18%</span>、自由港麦克莫兰 <span class="up">+12.49%</span>。12 月美联储会议纪要偏鹰，与会者一致支持加息 25 个基点至 4.00% 至 4.25%，几乎所有与会者认为进一步加息合适。港股 12-31 半日市收涨 0.22%，日经 <span class="up">+0.50%</span>，韩国 KOSPI <span class="down">-1.16%</span>。</p>
+<p><strong>假期政策面偏稳，但外部约束同步加码。</strong> 全国人大常委会 12-31 表决通过金融法、新修订银行业监督管理法、修改中国人民银行法的决定，2027 年 4 月 1 日起施行；证监会公布《证券市场先行赔付指导意见》；12 月制造业 PMI 49.5%，环比升 0.1 个百分点，连续两个月回升。另一侧，特朗普签署《网联汽车安全法案》禁止中国汽车进入美国市场，外交部表示强烈不满、坚决反对；美国对进口精炼铜自 1 月 1 日起征 15% 关税，2028 年 1 月 1 日升至 30%。</p>
+<p><strong>退市进入落地阶段，1 月 4 日同时有解禁与停牌。</strong> 山鹰国际（600567）0.34 元连续 20 日低于 1 元，触及交易类强制退市，已收到上交所《终止上市事先告知书》，1 月 4 日开市起停牌，不进退市整理期。＊ST瑞茂（600180）、＊ST东珠（603359）已收到终止上市决定，1 月 8 日摘牌。＊ST亿晶（600537）0.21 元连续 17 日低于 1 元，即使后续 3 个交易日连续涨停也将触及面值退市。绿地控股（600606）0.54 元连续 10 日破面值，栖霞建设（600533）0.96 元首次破面值。解禁端，1 月 4 日 16 只个股合计解禁约 279.52 亿元（同花顺 iFinD 逐只加总），智翔金泰 55.40 亿、明阳电气 52.33 亿居前，3 板网安龙头吉大正元解禁 3.59 亿、占总股本 5.91%。</p>
+<p><strong>1 月 4 日要看三件事</strong>：网安第 9 波能否扛住高位分歧与吉大正元解禁，铜线能否接住外围铜价与关税生效的定价，面值退市股在停牌与摘牌进度下是否继续向外扩散。常规「领涨/领跌板块、连板梯队、题材涨跌、退市风险扫描」仅在交易日盘后产出，今日不臆造。</p>
+<h2 id="sec2">二、核心指数表现（无当日数据，列 12-31 收盘作锚点）</h2>
+<p>以下均为 <strong>2026-12-31（周四）收盘</strong>，非 1 月 1 日数据。</p>
+<div class="tbl"><table><thead><tr><th>指数</th><th>收盘</th><th>涨跌幅</th><th>成交额 / 备注</th></tr></thead><tbody><tr><td>上证指数</td><td>3610.97</td><td><span class="up">+0.76%</span></td><td>成交 6041.22 亿，振幅 1.10%，重回 3600 点</td></tr><tr><td>深证成指</td><td>10497.77</td><td><span class="up">+1.68%</span></td><td>成交 7052.60 亿，振幅 2.09%</td></tr><tr><td>创业板指</td><td>2227.20</td><td><span class="up">+1.45%</span></td><td>成交 3102.25 亿，振幅 2.14%</td></tr><tr><td>科创50</td><td>1238.45</td><td><span class="up">+1.69%</span></td><td>成交 705.28 亿，振幅 2.70%</td></tr><tr><td>沪深300</td><td>3985.80</td><td><span class="up">+0.89%</span></td><td>成交 3847.90 亿，振幅 1.22%</td></tr><tr><td>北证50</td><td>777.25</td><td><span class="up">+2.43%</span></td><td>成交 92.13 亿，振幅 2.79%，当日最强</td></tr><tr><td>上证50</td><td>2817.38</td><td><span class="up">+0.80%</span></td><td>成交 1178.70 亿，振幅 1.33%</td></tr><tr><td>中证500</td><td>6444.33</td><td><span class="up">+2.11%</span></td><td>成交 2297.78 亿，振幅 2.69%</td></tr><tr><td>中证1000</td><td>6007.67</td><td><span class="up">+2.18%</span></td><td>成交 2846.29 亿，振幅 2.75%</td></tr></tbody></table></div>
+<p>2026 全年指数仍集体收跌，沪指累跌 9.02%、深成指累跌 22.38%、创业板指累跌 30.47%、北证50 累跌 46.04%、科创50 累跌 7.87%（格隆汇口径）。沪深京三市全年总成交额 562 万亿元、同比 <span class="up">+33.7%</span>，刷新年度纪录，全年每个交易日成交额均超 1 万亿元（陆家嘴财经早餐口径）。融资端，截至 12-30 两市融资余额 21438.63 亿元，较前一日减少 81.09 亿元。</p>
+<h2 id="sec3">三、市场情绪与量能（无当日数据，列 12-31 锚点）</h2>
+<p><strong>12-31 锚点情绪值</strong>：上涨 4758 只、下跌 711 只、平盘 117 只，红盘率 85.2%（前一日 24.4%）；涨幅 5% 以上 530 只、跌幅 5% 以上 76 只，两端 6.97:1。东财池涨停 77 只、跌停 15 只、炸板 18 只，封板率 81.1%（前一日 69.5%），最高 3 板，连板 7 只；阈值口径涨停 131 只、跌停 29 只。两市成交 13179.59 亿，放量 605.84 亿。情绪观测指数（12-31 收盘）：A股平均股价 21.847 元/<span class="up">+2.38%</span>、昨日涨停表现 <span class="up">+2.38%</span>、昨日连板 <span class="up">+2.83%</span>、昨日成交前十 <span class="up">+3.15%</span>、微盘股 <span class="up">+0.87%</span>。昨日 41 只涨停股今日涨 28 跌 12 平 1，中位 <span class="up">+2.56%</span>，晋级 7 只。</p>
+<p class="k">题材持续性逐条核对（12-31 收盘状态，供 1 月 4 日验证）</p>
+<ol><li>网络安全/AI 安全/信创与软件，第 9 波，全面爆发。时间线：12-17 首爆、12-18 分化、12-21 第 2 波重启、12-22 杀跌、12-24 第 4 波、12-25 第 5 波、12-28 第 6 波、12-29 第 7 波、12-30 缩圈第 8 波（天融信 4 板断板、永信至诚 <span class="down">-16.62%</span>）、12-31 第 9 波反包。龙头天融信（002212）12 天 7 板，封 2.045 亿；3 板中新赛克（002912）封 2.815 亿、0 次开板，吉大正元（003029）封 0.741 亿；中军紫光股份（000938）封 5.144 亿、网宿科技（300017）20cm 封 3.960 亿。后排 20cm 批量跟上：奇安信-U（688561）、盛邦安全（688651）、英方软件（688435）、星环科技-U（688031）、国芯科技（688262）、邦彦技术（688132）；10cm 后排京北方（002987）、常山北明（000158）、证通电子（002197）、楚天龙（003040）。高位没有滞涨，前排 3 板封死、后排推得动前排。分歧在封单质量与事实口径：安恒信息盘中 <span class="up">+19.04%</span> 炸板，盛邦安全封单 0.009 亿；中国支付清算协会 12-31 回应称支付机构未接入企业与银行机构间的直连付款通道，初步核实主要是企业端财务系统遭零星攻击；奇安信 12-31 晚间异动公告明确「AI 安全相关产品的收入占公司营业收入比例较小，未来新增订单规模尚存在不确定性」。1 月 4 日重点看首板后排能否继续顶住，以及龙头与 3 板在中军分歧后的承接。</li></ol>
+<ol><li>工业金属与铜，事件驱动第 1 天。龙头金诚信（603979）涨停但封单 0.024 亿，洛阳钼业（603993）封 0.056 亿、开板 2 次，西部矿业（601168）开板 3 次，盛龙股份（001257）2 连板封 0.434 亿；后排江西铜业炸板收 <span class="up">+9.56%</span>，铜陵有色、紫金矿业涨超 7%。关税生效在 2027 与 2028 年，当天没有一吨铜被实际加税，属于政策路径提前定价。封单普遍很薄，前排带不动后排的苗头已经出现。1 月 4 日看外围铜价能否守住 12-31 涨幅（伦铜 <span class="up">+4.09%</span>、沪铜主连 <span class="up">+8.18%</span>）以及 A 股铜线是否补封单。</li></ol>
+<ol><li>机器人与减速器，第 15 天反抽第 1 天。宁波东力封 1.763 亿，模塑科技封 1.087 亿，多数首板封单薄，无连板梯队。此前 12-28 至 12-30 连续杀跌两天，广东鸿图、华新精科、南方精工、襄阳轴承等跌停。12-31 属超跌反抽，前排尚不能带动后排形成梯队，1 月 4 日看是否出现 2 板确认。</li></ol>
+<ol><li>银行红利，退潮第 2 天。货币金融服务 <span class="down">-1.50%</span>，交通银行 <span class="down">-2.72%</span>、农业银行 <span class="down">-2.15%</span>，昨日集体创新高的银行股成了资金提款机，后排推不动前排，资金转向网安与铜。</li></ol>
+<ol><li>地产与低价面值股，跌停端集中失血。15 只跌停里 12 只是 1 元附近低价股：福星股份 0.33 元、山鹰国际 0.34 元、荣盛发展 0.27 元、绿地控股 0.54 元、华发股份 0.89 元、美邦服饰 0.37 元、中公教育 0.68 元、众泰汽车 0.85 元。另一头 ＊ST国中 0.81 元 <span class="up">+9.46%</span>、ST易购 0.99 元 <span class="up">+7.61%</span>、＊ST春兴 1.65 元涨停，面值敏感股被游资反向拉抬，跌停端没有承接。假期山鹰国际已锁定退市并停牌，1 月 4 日这批票的分化会更极端。</li></ol>
+<ol><li>水产/渔业/餐饮，退潮第 6 天。餐饮业 <span class="down">-2.95%</span> 行业倒数第一，渔业 <span class="down">-2.25%</span>、水产品 <span class="down">-1.80%</span>、水域改革 <span class="down">-1.01%</span>，东方海洋跌停收 5.50 元，国联水产 <span class="up">+1.98%</span> 已是水产品板块领涨股。全市场 85.2% 个股上涨的环境里仍能收跌，后排推不动前排，连反抽都没能组织起来。</li></ol>
+<h2 id="sec4">四、短线连板梯队（无当日数据，列 12-31 锚点）</h2>
+<div class="tbl"><table><thead><tr><th>高度</th><th>家数</th><th>个股与代码</th><th>封单 / 开板质量</th></tr></thead><tbody><tr><td>3 板</td><td>3</td><td>中新赛克（002912）</td><td>封 2.815 亿，0 次开板，成交 1.44 亿</td></tr><tr><td>3 板</td><td></td><td>吉大正元（003029）</td><td>封 0.741 亿，开板 1 次，成交 9.34 亿；1 月 4 日解禁 3.59 亿、占总股本 5.91%</td></tr><tr><td>3 板</td><td></td><td>天普股份（605255）</td><td>封 0.0007 亿，开板 7 次，成交 2.24 亿</td></tr><tr><td>2 板</td><td>4</td><td>盛龙股份（001257）</td><td>封 0.434 亿，开板 2 次，成交 8.20 亿</td></tr><tr><td>2 板</td><td></td><td>电科数字（600850）</td><td>封 0.131 亿，0 次开板，成交 6.34 亿</td></tr><tr><td>2 板</td><td></td><td>中铝国际（601068）</td><td>封 0.100 亿，0 次开板，成交 0.44 亿</td></tr><tr><td>2 板</td><td></td><td>勘设股份（603458）</td><td>封 0.010 亿，0 次开板，成交 1.45 亿</td></tr><tr><td>首板</td><td>70</td><td>紫光股份、网宿科技、天融信、京北方、常山北明、宁波东力、三六零、奇安信-U、英方软件、盛邦安全、金诚信、洛阳钼业等</td><td>封单过亿 11 只；封单不足 0.05 亿 26 只</td></tr></tbody></table></div>
+<p><strong>12-31 高度维持 3 板，连板家数 7 只，比前一日少 1 只。</strong> 3 板位全是网安与天普股份：中新赛克缩量一字，封单是当日成交的近两倍；吉大正元开板 1 次后回封；天普股份开板 7 次、封单 0.0007 亿，是梯队里最不稳的一只。2 板 4 只里盛龙股份属铜线，电科数字属网安线，中铝国际与勘设股份各带一条独立小线。连板数量没有随涨停潮扩张，12-31 是首板铺开、高度不接力的一天。</p>
+<p><strong>封板质量与负反馈</strong>：77 只涨停里封单过亿 11 只，封单不足 0.05 亿 26 只，占三分之一；开板 3 次以上 5 只。炸板 18 只，安恒信息 <span class="up">+19.04%</span>、康众科技 <span class="up">+20.01%</span> 未封住。负反馈集中在旧高位与低价端：前一日 3 板天地源炸板 <span class="up">+7.49%</span>，2 板古汉医药跌停 <span class="down">-10.04%</span>、金融街 <span class="down">-9.19%</span>、惠城环保 <span class="down">-5.80%</span>。昨日涨停指数 <span class="up">+2.38%</span>、昨日连板指数 <span class="up">+2.83%</span>，接力端整体修复，高位断板与面值退市两条负反馈线没有消失。1 月 4 日看 3 板能否晋级、首板溢价能否延续。</p>
+<h2 id="sec5">五、题材涨跌分析（休市日不产出当日领涨/领跌 3 个）</h2>
+<p>以下为 <strong>2026-12-31 收盘锚点</strong>，供 1 月 4 日对照验证。</p>
+<h3>领涨 3 个（12-31 收盘锚点）</h3>
+<p class="k">1. 网络安全/AI 安全/信创与软件（第 9 波，全面爆发）</p>
+<ul><li>板块表现：信息安全 <span class="up">+10.98%</span>（15 只、成交 286.86 亿），国产软件 <span class="up">+6.21%</span>（23 只、成交 213.28 亿），华为鸿蒙 <span class="up">+5.89%</span>，电子支付 <span class="up">+5.10%</span>，鸿蒙概念 <span class="up">+4.13%</span>；行业端软件和信息技术服务业 <span class="up">+5.51%</span>（100 只、成交 347.33 亿）、互联网和相关服务 <span class="up">+3.62%</span>。</li><li>代表个股：天融信（002212）<span class="up">+9.97%</span>，12 天 7 板，封 2.045 亿、中新赛克（002912）<span class="up">+9.99%</span>，3 连板，封 2.815 亿、吉大正元（003029）<span class="up">+10.01%</span>，3 连板，封 0.741 亿、紫光股份（000938）<span class="up">+10.02%</span>，封 5.144 亿、网宿科技（300017）<span class="up">+19.99%</span>，20cm 涨停，封 3.960 亿、三六零（601360）<span class="up">+9.96%</span>，封 0.674 亿、奇安信-U（688561）<span class="up">+20.01%</span>，20cm 涨停、盛邦安全（688651）<span class="up">+20.00%</span>，封 0.009 亿、京北方（002987）<span class="up">+10.00%</span>，封 2.463 亿、常山北明（000158）<span class="up">+9.97%</span>，封 1.654 亿、达梦数据（688692）<span class="up">+14.30%</span>、安恒信息（688023）<span class="up">+19.04%</span>，炸板</li><li>涨跌逻辑：中国香港金管局披露银行网安事故约八成针对银行系统并发布 AI 网络风险指引；谷歌确认两款 Gemini 4 模型代码副本失窃；公安部刑侦局提示 AI 攻击银企直联端口；工行、农行、建行拟将 2027 年网安预算上调约 10% 至 15%；国家数据局就《国家数据基础设施建设行动计划》征求意见。资金从网安单点外溢到国产数据库、灾备、金融 IT 与 AI 软件。中国支付清算协会随后澄清直连通道口径，奇安信 12-31 晚间提示 AI 安全收入占比小，1 月 4 日要防高位分歧。</li></ul>
+<p class="k">2. 工业金属与铜（关税落地第 1 天）</p>
+<ul><li>板块表现：有色金属矿采选业 <span class="up">+2.85%</span>（28 只、成交 379.10 亿），黑色金属矿采选业 <span class="up">+3.95%</span>，开采辅助活动 <span class="up">+4.73%</span>；沪铜主力盘中触及 99700 元/吨涨停、午盘报 98770 元/吨 <span class="up">+7.98%</span>，COMEX 铜日内一度涨超 16%。</li><li>代表个股：金诚信（603979）<span class="up">+10.01%</span>，封 0.024 亿、洛阳钼业（603993）<span class="up">+10.01%</span>，封 0.056 亿，开板 2 次，成交 53.09 亿、西部矿业（601168）<span class="up">+10.01%</span>，封 0.028 亿，开板 3 次、盛龙股份（001257）<span class="up">+10.00%</span>，2 连板，封 0.434 亿、北方铜业（000737）<span class="up">+10.00%</span>，封 0.892 亿、藏格矿业（000408）<span class="up">+10.00%</span>，封 0.391 亿、江西铜业（600362）<span class="up">+9.56%</span>，炸板、铜陵有色（000630）涨超 7%、紫金矿业（601899）涨超 7%</li><li>涨跌逻辑：美国白宫 12-30 发布公告，依 232 条款自 2027-01-01 对进口精炼铜征 15% 关税、2028-01-01 升至 30%；智利 Los Bronces 铜矿停产延长至 2027-01-15，上期所铜库存约 1.95 万吨处历史低位。港口与资源端强于加工端，封单普遍偏薄。1 月 1 日关税已正式生效，外围铜矿股 12-31 大涨，1 月 4 日看 A 股铜线是否走出第二段。</li></ul>
+<p class="k">3. 机器人与减速器（连杀两天后反抽第 1 天）</p>
+<ul><li>板块表现：智能机器 <span class="up">+3.21%</span>，汽车电子 <span class="up">+3.48%</span>，多为低位首板，无连板梯队。</li><li>代表个股：宁波东力（002164）涨停，封 1.763 亿、模塑科技（000700）涨停，封 1.087 亿、宁波华翔（002048）涨停、奥普光电（002338）涨停，封 1.273 亿、科远智慧（002380）涨停、嵘泰股份（605133）涨停</li><li>涨跌逻辑：12-28 至 12-30 机器人连续杀跌，高位股批量跌停，12-31 随全市场普涨反抽，资金挑封单相对扎实的低位票，前排尚未带动后排形成梯队。</li></ul>
+<h3>领跌 3 个（12-31 收盘锚点）</h3>
+<p class="k">1. 银行与红利（昨日最强，12-31 退潮）</p>
+<ul><li>板块表现：货币金融服务 <span class="down">-1.50%</span>（44 只、成交 412.00 亿），行业跌幅第三；银行 ETF 华宝 <span class="down">-1.70%</span>、银行 ETF 富国 <span class="down">-1.68%</span>。</li><li>代表个股：交通银行（601328）<span class="down">-2.72%</span>、农业银行（601288）<span class="down">-2.15%</span>、沪农商行（601825）跌幅居前、青岛港（601298）走弱、中国外运（601598）走弱</li><li>涨跌逻辑：12 月银行等红利股连创新高，建设银行、中信银行、江苏银行年涨超 30%。12-31 资金从防御切向 AI 安全与铜这类高弹性题材，昨日集体创新高的票同步回撤，属年末调仓。</li></ul>
+<p class="k">2. 地产与低价面值股（跌停端集中失血）</p>
+<ul><li>板块表现：跌停 15 只里 12 只是 1 元附近低价股，地产链仍是最集中的杀跌方向。</li><li>代表个股：绿地控股（600606）<span class="down">-10.00%</span>，0.54 元跌停、华发股份（600325）<span class="down">-10.10%</span>，0.89 元跌停、福星股份（000926）<span class="down">-10.81%</span>，0.33 元跌停、山鹰国际（600567）<span class="down">-10.53%</span>，0.34 元跌停、荣盛发展（002146）<span class="down">-10.00%</span>，0.27 元跌停、美邦服饰（002269）<span class="down">-9.76%</span>，0.37 元、中公教育（002607）<span class="down">-9.33%</span>，0.68 元、众泰汽车（000980）<span class="down">-9.57%</span>，0.85 元</li><li>涨跌逻辑：连续 20 个交易日收盘价低于 1 元即触发交易类强制退市，年末最后几个交易日继续发酵。假期山鹰国际已确认触及并停牌，＊ST瑞茂、＊ST东珠已定 1 月 8 日摘牌，1 月 4 日这批低价股仍面临出清压力。</li></ul>
+<p class="k">3. 水产、渔业与餐饮（退潮第 6 天）</p>
+<ul><li>板块表现：餐饮业 <span class="down">-2.95%</span> 行业倒数第一，渔业 <span class="down">-2.25%</span>，水产品 <span class="down">-1.80%</span>（9 只、成交 37.85 亿），水域改革 <span class="down">-1.01%</span>（10 只、成交 38.93 亿）。</li><li>代表个股：东方海洋（002086）<span class="down">-9.98%</span>，跌停收 5.50 元、国联水产（300094）<span class="up">+1.98%</span>，水产品板块领涨股、创新医疗（002173）<span class="up">+2.01%</span>，水域改革板块领涨股、九阳股份（002242）延续调整</li><li>涨跌逻辑：12-25 以来水产餐饮连续退潮，此前反抽的领涨股先后跌停。12-31 在全市场 85.2% 个股上涨的环境里仍无修复，后排推不动前排，退潮进入第 6 天。</li></ul>
+<h2 id="sec6">六、风险提示</h2>
+<p><strong>今日无。</strong> 休市日无当日领涨股，退市/ST 三项核对（简称含 ST/＊ST、股价低于 2 元、立案调查/重整/净资产为负/连续亏损）均不适用。</p>
+<p><strong>下一交易日风险预告（非今日领涨股，仅作 1 月 4 日持仓排雷）</strong>：下表为 2026-12-31 晚间至 2027-01-01 公告确认的退市、停牌与重大风险事项，股价均为 12-31 收盘价或公告披露价，非今日价。</p>
+<div class="tbl"><table><thead><tr><th>个股</th><th>代码</th><th>12-31 收盘锚点</th><th>股价</th><th>风险类型</th></tr></thead><tbody><tr><td>山鹰国际</td><td>600567</td><td>跌停 <span class="down">-10.53%</span></td><td>0.34 元</td><td>连续 20 日低于 1 元，触及交易类强制退市，1 月 4 日开市起停牌，不进退市整理期；实控人吴明武 11-03 被证监会立案；前三季归母亏 11.43 亿</td></tr><tr><td>＊ST亿晶</td><td>600537</td><td>跌停</td><td>0.21 元</td><td>连续 17 日低于 1 元、市值 2.49 亿连续 7 日低于 5 亿，第九次风险提示；2025 年末净资产为负、2026 三季末归母净资产 -2.84 亿；重整未获法院受理</td></tr><tr><td>绿地控股</td><td>600606</td><td>跌停 <span class="down">-10.00%</span></td><td>0.54 元</td><td>连续 10 日低于 1 元，第二次面值退市风险提示；前三季营收 909.26 亿同比 <span class="down">-28.96%</span>、归母净利 -7.22 亿</td></tr><tr><td>栖霞建设</td><td>600533</td><td>首破面值</td><td>0.96 元</td><td>12-31 收盘价首次低于 1 元，第一次面值退市风险提示；控股股东 12-29 至 12-31 已增持 1985.94 万股、占总股本 1.89%</td></tr><tr><td>＊ST瑞茂</td><td>600180</td><td>已停牌</td><td>低于 1 元</td><td>连续 20 日低于 1 元，12-31 收到上交所终止上市决定，1 月 8 日摘牌，不进退市整理期</td></tr><tr><td>＊ST东珠</td><td>603359</td><td>已停牌</td><td>未取当日价</td><td>连续 20 日收盘总市值低于 5 亿元，12-31 收到终止上市决定，1 月 8 日摘牌，不进退市整理期</td></tr><tr><td>重庆钢铁</td><td>601005</td><td>新一轮破面值计数中</td><td>0.97 元（12-25）</td><td>12-25 为新一轮首次低于 1 元，董事长提议回购额度由 0.75 至 1.5 亿提至 5 至 10 亿，待 12-30 股东会审议后实施</td></tr><tr><td>＊ST瑞和</td><td>002620</td><td>复牌跌停</td><td>4.83 元</td><td>重整计划执行完毕并申请撤销因重整实施的退市风险警示，但 2025 年末经审计净资产为负情形未消除，仍叠加实施退市风险警示及其他风险警示；三季末归母权益 -1.22 亿、资产负债率 95.83%</td></tr><tr><td>三安光电</td><td>600703</td><td>控股股东风险</td><td>未取当日价</td><td>厦门中院 12-31 决定对控股股东三安电子、三安集团启动预重整；合计持股 26.30%，累计质押 7.94 亿股占所持 60.52% 且已司法冻结，可能影响股权结构及控制权</td></tr></tbody></table></div>
+<p>逐只关键事实（均引公告或权威报道原文要点，无据不推测）：</p>
+<p><strong>1. 山鹰国际（600567）0.34 元。</strong> 山鹰国际控股股份公司《关于公司股票触及交易类强制退市的风险提示暨停牌的公告》（公告编号 2027-001，2027-01-01 刊载）原文："截至 2026 年 12 月 31 日，公司股票收盘价 0.34 元，公司股票已连续 20 个交易日每日股票收盘价均低于 1 元，触及《上海证券交易所股票上市规则》第 9.2.1 条第一款第（一）项规定的交易类强制退市情形"；"公司股票自 2027 年 1 月 4 日（周一）开市起停牌"；"交易类强制退市公司股票不进入退市整理期交易"。同日《关于收到上海证券交易所终止上市事先告知书的公告》载明，上交所 12-31 下发上证公函【2026】2027 号《终止上市事先告知书》，上市委员会将在听证、陈述申辩期限届满或听证程序结束后 15 个交易日内审议；另收到上证公函【2026】2026 号监管工作函，载明"本所已经发出交易类强制退市的事先告知书"。中国基金报 12-31 报道，公司实控人、董事长吴明武于 2026 年 11 月 3 日因涉嫌内幕交易和短线交易被证监会立案，2026 年前三季度归母净利润 -11.43 亿元、亏损同比扩大 294.64%，12 月 22 日至 31 日连续 8 个交易日跌停。公告另载，收购人程俊部分要约收购价 1.18 元/股、期限至 2027 年 2 月 1 日，截至 12-30 预受要约股份占总股本 22.38%，为预定收购数量 3.10 亿股的 4.48 倍，仍按规则办理预受要约，投资者需留意停牌与退市风险。</p>
+<p><strong>2. ＊ST亿晶（600537）0.21 元。</strong> 亿晶光电科技股份有限公司《关于公司股票存在可能因股价低于 1 元而终止上市的第九次风险提示公告》（公告编号 2027-001，2027-01-01 刊载）原文："公司股票于 2026 年 12 月 31 日收盘价为 0.21 元/股，已连续 17 个交易日收盘价低于 1 元。即使后续 3 个交易日连续涨停，也将因公司股票收盘价连续 20 个交易日低于 1 元而触及交易类强制退市"；"公司股票收盘总市值为 2.49 亿元，已连续 7 个交易日低于 5 亿元"，触及市值退市情形。公告载明"截至目前，公司尚未收到江苏省常州市中级人民法院受理重整申请的文件"；2025 年年度期末净资产为负值，2026 年三季报归母净资产 -283,932,486.67 元，2026 年度经审计净资产仍为负值以及财务报告仍被出具非标准审计意见的可能性较高。交易类强制退市不进入退市整理期。</p>
+<p><strong>3. 绿地控股（600606）0.54 元。</strong> 绿地控股集团股份有限公司《关于公司股票存在可能因股价低于 1 元/股被终止上市的第二次风险提示公告》（临 2026-077，2027-01-01 刊载）原文："公司股票于 2026 年 12 月 31 日收盘价为 0.54 元/股，已连续 10 个交易日收盘价低于 1 元"；依据上交所《股票上市规则》第 9.2.1 条第一款第（一）项，连续 20 个交易日低于 1 元将终止上市，且不进入退市整理期。公告载明，2026 年前三季度营业总收入 909.26 亿元、同比下降 28.96%，归母净利润 -7.22 亿元；公司称当前经营正常，不存在应披未披重大信息。</p>
+<p><strong>4. 栖霞建设（600533）0.96 元。</strong> 南京栖霞建设股份有限公司《关于公司股票存在可能因股价低于 1 元而终止上市的首次风险提示公告》（2027-01-01 刊载）原文："公司股票 2026 年 12 月 31 日收盘价为 0.96 元/股，公司股票收盘价首次低于 1 元"，本公告为第一次终止上市风险提示；依据上交所《股票上市规则》第 9.2.1 条第一款第（一）项，连续 20 个交易日低于 1 元将触及交易类强制退市。公告载明，控股股东南京栖霞建设集团有限公司 12-29 披露 12 个月内增持 2000 万至 4000 万元计划，12-29 至 12-31 已集中竞价增持 19,859,400 股、占总股本 1.89%；公司目前生产经营活动正常。</p>
+<p><strong>5. ＊ST瑞茂（600180）与 ＊ST东珠（603359）。</strong> 瑞茂通供应链管理股份有限公司《股票终止上市暨摘牌的公告》（公告编号 2027-001，2027-01-01 刊载）原文："公司于 2026 年 12 月 31 日收到上海证券交易所出具的《关于瑞茂通供应链管理股份有限公司股票终止上市的决定》"；"截至 2026 年 12 月 14 日，你公司股票已连续 20 个交易日每日股票收盘价均低于 1 元"；"终止上市暨摘牌日为 2027 年 1 月 8 日"，不进入退市整理期，主办券商为华龙证券。财联社 12-31 盘后公告集锦载明，＊ST东珠（603359）"因公司股票连续 20 个交易日每日收盘总市值均低于 5 亿元，触及交易类强制退市情形，上交所决定终止公司股票上市"，不进入退市整理期，终止上市暨摘牌日为 2027 年 1 月 8 日，主办券商为江海证券。</p>
+<p><strong>6. 重庆钢铁（601005）0.97 元（12-25 收盘锚点）。</strong> 重庆钢铁股份有限公司《关于公司 A 股股票存在可能因股价低于 1 元被终止上市的风险提示公告》（2026-12-26 刊载）原文："公司 A 股股票于 2026 年 12 月 25 日收盘价为 0.97 元/股，低于 1 元"；12-23 首次低于 1 元后，12-24 收盘回升至 1.07 元，该轮次连续计数已中断清零，12-25 为新一轮第一次风险提示。公告载明董事长王虎祥提议将回购资金由 0.75 至 1.5 亿元提升至 5 至 10 亿元，待 12-30 股东会审议通过后尽快实施。1 月 4 日继续核对面值计数与回购落地进度。</p>
+<p><strong>7. ＊ST瑞和（002620）4.83 元。</strong> 每日经济新闻 12-31 报道，公司发布重整计划执行完毕及股票复牌相关公告，本次重整实际转增 5.15 亿股，总股本由 3.77 亿股增至 8.92 亿股，已向深交所申请撤销因破产重整而被实施的退市风险警示；公告明确提示，由于 2025 年末经审计净资产为负值的情形尚未消除，公司股票仍将继续被叠加实施退市风险警示及其他风险警示，若 2026 年度触及终止上市相关规定，深交所将决定公司股票终止上市。12-31 复牌当日收盘跌停报 4.83 元。三季报显示前三季营收 2.92 亿元、同比 <span class="down">-11.62%</span>，归母净利润 -6630.05 万元，9 月末归母所有者权益 -1.22 亿元、资产负债率 95.83%。</p>
+<p><strong>8. 三安光电（600703）。</strong> 第一财经 12-31 晚间公告汇总载明，公司公告"于 2026 年 12 月 31 日收到控股股东三安电子通知，厦门中院决定对三安电子、三安集团启动预重整程序"；截至公告披露日，三安电子和三安集团合计持有公司股份 13.12 亿股、占总股本 26.30%，累计质押股份 7.94 亿股、占两家股东所持公司股份的 60.52%，上述股份已被司法冻结；预重整备案登记不构成对破产重整申请的受理，是否进入破产重整程序存在不确定性，若完成重整程序可能对公司股权结构及控制权产生影响。</p>
+<p><strong>另附程序性进展</strong>：证券时报·e公司 12-31 晚间快讯载明，＊ST华幸申请撤销因重整被实施的退市风险警示；山鹰国际收到上交所终止上市事先告知书与监管工作函。以上均为公告确认事实，未对股价或后续审批结果作推断。</p>
+<h2 id="sec7">七、外围观察（12-31 当地收盘 + 假期政策与事件）</h2>
+<h3>全球股市</h3>
+<div class="tbl"><table><thead><tr><th>市场/指数</th><th>收盘</th><th>涨跌幅</th><th>备注</th></tr></thead><tbody><tr><td>道琼斯工业平均指数</td><td>49520.78</td><td><span class="down">-0.88%</span></td><td>四连跌，2026 全年 <span class="up">+3.03%</span></td></tr><tr><td>标普500</td><td>7265.61</td><td><span class="down">-0.90%</span></td><td>四连跌，2026 全年 <span class="up">+6.14%</span>，连续第 4 年年线上涨</td></tr><tr><td>纳斯达克综合指数</td><td>24493.17</td><td><span class="down">-0.96%</span></td><td>2026 全年 <span class="up">+5.38%</span></td></tr><tr><td>费城半导体指数</td><td>9339.92</td><td><span class="down">-1.60%</span></td><td>连续第 3 日下跌，2026 全年 <span class="up">+31.86%</span></td></tr><tr><td>纳斯达克中国金龙指数</td><td>未取收盘点位</td><td><span class="up">+0.36%</span></td><td>哔哩哔哩 <span class="up">+2.89%</span>、理想汽车 <span class="up">+2.39%</span>、金山云涨超 5%</td></tr><tr><td>恒生指数</td><td>22773.48</td><td><span class="up">+0.22%</span></td><td>12-31 半日市，南向资金净买入近 118 亿港元</td></tr><tr><td>恒生科技指数</td><td>3528.55</td><td><span class="up">+0.09%</span></td><td>资源股、医药股大涨</td></tr><tr><td>恒生中国企业指数</td><td>7753.47</td><td><span class="up">+0.28%</span></td><td>同上</td></tr><tr><td>日经225</td><td>61060.46</td><td><span class="up">+0.50%</span></td><td>12-31 收盘</td></tr><tr><td>韩国 KOSPI</td><td>5177.80</td><td><span class="down">-1.16%</span></td><td>12-31 收盘</td></tr></tbody></table></div>
+<p>欧股 12-31 各家口径有分歧：国际金融报列德国 DAX30 26585.06/<span class="up">+0.35%</span>、法国 CAC40 8377.92/<span class="down">-0.32%</span>、英国富时100 10954.15/<span class="up">+0.05%</span>、欧洲斯托克50 6300.81/<span class="down">-0.17%</span>；腾讯新闻《今晨财经必读》称英国富时100 10960.29/<span class="up">+0.11%</span>、法国 CAC40 8377.92/<span class="down">-0.32%</span>、德国法兰克福股市休市。两者不一致，这里并列保留，不取单一口径。1 月 1 日无新的亚太与欧美收盘。</p>
+<p>个股层面，美股大型科技多数收跌，特斯拉 <span class="up">+0.63%</span>、谷歌 <span class="down">-0.28%</span>、苹果 <span class="down">-0.78%</span>、微软 <span class="down">-1.05%</span>、英伟达 <span class="down">-1.33%</span>、Anthropic 跌超 5%；半导体与存储走低，美光 <span class="down">-2.61%</span>（2026 全年 <span class="up">+138.49%</span>）、AMD <span class="down">-1.41%</span>（全年 <span class="up">+117.77%</span>）、Arm 与闪迪跌超 2%。铜业股逆势爆发，Global X 铜矿 ETF <span class="up">+7.28%</span>、Trekor Metals <span class="up">+24.18%</span>、Hudbay Minerals 涨超 13%、自由港麦克莫兰 <span class="up">+12.49%</span>。金融股全线收跌，能源与黄金股多数收涨。</p>
+<h3>商品、汇率与利率</h3>
+<ul><li>国际油价大涨。腾讯新闻 1 月 1 日引纽约商品交易所数据，2027 年 2 月交货的轻质原油期货报 80.87 美元/桶、<span class="up">+5.91%</span>，3 月交货的伦敦布伦特原油报 90.33 美元/桶、<span class="up">+7.13%</span>；国际金融报口径 WTI 80.92 美元/桶/<span class="up">+5.97%</span>、布伦特 90.05 美元/桶/<span class="up">+6.80%</span>。市场担忧美国对伊朗发动新一轮军事打击，特朗普据报尚未作最终决定。</li><li>铜与贵金属齐涨。国际金融报 12-31 口径：伦铜 12464.00 美元/吨/<span class="up">+4.09%</span>，沪铜主连 98950 元/吨/<span class="up">+8.18%</span>，现货黄金 3577.63 美元/盎司/<span class="up">+1.45%</span>，COMEX 黄金期货 3588.90 美元/盎司/<span class="up">+1.56%</span>。腾讯新闻口径：纽商所 2027 年 2 月黄金期货 3596.70 美元/盎司/<span class="up">+1.79%</span>，3 月白银期货 42.736 美元/盎司/<span class="up">+5.34%</span>。2026 全年 COMEX 黄金跌 20.9%、白银跌 42.44%（第一财经口径），年度与单日方向相反。</li><li>利率与汇率。同花顺财经早餐 1 月 1 日列美国 10 年期国债收益率升至 5.175%，为 10 月 14 日以来最高；国际金融报列 12-31 人民币对美元中间价 6.6988、上调 10 基点，在岸人民币 6.6688、上调 62 基点。</li></ul>
+<h3>假期政策与事件</h3>
+<ul><li>金融立法落地。新华社消息，十四届全国人大常委会第二十六次会议 12-31 表决通过金融法、新修订的银行业监督管理法、关于修改中国人民银行法的决定，均自 2027 年 4 月 1 日起施行。金融法是我国金融领域管总的基础性、综合性、统领性法律。央行称本次中国人民银行法修改健全了货币政策和宏观审慎政策双支柱调控框架。</li><li>宏观与监管。国家统计局 12 月制造业 PMI 49.5%，环比升 0.1 个百分点，连续两个月回升，非制造业 PMI 50.0%、综合 PMI 50.4%；李强主持召开国务院常务会议部署"两重"建设，要求加强与"十五五"规划重大工程和"六张网"建设统筹衔接，研究新就业群体参加社会保险；证监会公布《证券市场先行赔付指导意见》，将先行赔付情况作为行政处罚裁量等考量因素，并通报金通灵、美尚生态、锦州港证券虚假陈述行政处罚与刑事移送；金融监管总局召开银行业、保险业高质量发展座谈会，要求全面加强风险防控，加大对科技创新、"十五五"重大工程、"六张网"建设、民营和中小微企业、服务消费等领域金融支持；深交所表示 2027 年将全力维护市场平稳运行；全国人大常委会决定十四届全国人大五次会议 3 月 5 日在北京召开。</li><li>海外与贸易。美联储 12-30 公布 12 月 8 日至 9 日会议纪要，与会者一致支持加息 25 个基点至 4.00% 至 4.25%，几乎所有与会者认为基准情形下进一步加息可能是合适的，个别与会者认为若通胀回落缺乏令人信服的进展，单次加息超过 25 个基点可能变得合适；下次议息会议为 2027 年 1 月 26 日至 27 日（新华社）。同花顺财经早餐另列市场普遍预期 1 月会议加息 25 个基点。特朗普已签署《网联汽车安全法案》，禁止中国汽车进入美国市场，外交部发言人毛宁表示强烈不满、坚决反对；特朗普将加拿大汽车关税上调至 35%，加拿大总理回应"毫无正当理由"；美国对进口精炼铜自 1 月 1 日起征 15% 关税，2028 年 1 月 1 日升至 30%，部分贸易伙伴符合条件产品可申请退税。</li><li>公司与司法。第一财经汇总：法院裁定恒大地产集团破产；长存控股 IPO 审核状态变更为"中止"；亿纬锂能预告 2026 年净利润同比预增 46% 至 56%；中国武夷全资子公司中武电商部分贸易存货被交易对手方擅自处置，已提起刑事控告，预计最大损失敞口约 5.3 亿元。财联社盘后公告集锦：光智科技控股子公司签署 6.01 亿美元磷化铟衬底长期供货协议，占最近年度主营收入超 100%；亿田智能子公司 10 亿元算力中心项目建设合同终止；奇安信 3 天 2 板异动公告称 AI 安全相关产品收入占公司营业收入比例较小。</li></ul>
+<h2 id="sec8">八、下一交易日（1 月 4 日周一）关注清单</h2>
+<p class="k">1. 主线验证</p>
+<ul><li>网络安全/AI 安全/信创：第 9 波全面爆发后进入分歧验证。看 3 板中新赛克、吉大正元与天融信的承接，中军紫光股份、网宿科技封单能否维持，后排 20cm 是否继续跟上。反向信号是奇安信「AI 安全收入占比小」的异动澄清、中国支付清算协会对银企直联事件的口径修正，以及安恒信息等后排炸板。</li><li>工业金属与铜：关税 1 月 1 日正式生效，外围铜矿股 12-31 已大涨，看 A 股铜线能否从首日薄封走向梯队，重点看金诚信、洛阳钼业、西部矿业、盛龙股份的封单与江西铜业能否补涨。</li><li>机器人与减速器：反抽第 1 天无连板梯队，看宁波东力、模塑科技能否晋级 2 板，决定是反抽还是新一轮。</li><li>退潮侧：银行红利、地产与低价面值股、水产餐饮。地产与面值端在假期退市公告落地后压力更集中。</li></ul>
+<p class="k">2. 解禁（1 月 4 日，16 只，合计约 279.52 亿元，同花顺 iFinD 口径）</p>
+<div class="tbl"><table><thead><tr><th>个股</th><th>代码</th><th>解禁市值</th><th>占总股本</th></tr></thead><tbody><tr><td>智翔金泰</td><td>688443</td><td>55.40 亿</td><td>60.90%</td></tr><tr><td>明阳电气</td><td>301291</td><td>52.33 亿</td><td>43.69%</td></tr><tr><td>华润新能源</td><td>001248</td><td>30.15 亿</td><td>2.31%</td></tr><tr><td>裕太微</td><td>688515</td><td>29.72 亿</td><td>37.73%</td></tr><tr><td>达利凯普</td><td>301566</td><td>26.42 亿</td><td>40.17%</td></tr><tr><td>天广实</td><td>920319</td><td>21.98 亿</td><td>49.81%</td></tr><tr><td>仁信新材</td><td>301395</td><td>20.58 亿</td><td>43.41%</td></tr><tr><td>金杨精密</td><td>301210</td><td>19.57 亿</td><td>41.18%</td></tr><tr><td>中微公司</td><td>688012</td><td>12.63 亿</td><td>0.54%</td></tr><tr><td>吉大正元</td><td>003029</td><td>3.59 亿</td><td>5.91%</td></tr><tr><td>紫金银行</td><td>601860</td><td>2.72 亿</td><td>2.99%</td></tr><tr><td>诺思兰德</td><td>920047</td><td>2.26 亿</td><td>8.58%</td></tr><tr><td>伟星股份</td><td>002003</td><td>1.13 亿</td><td>0.71%</td></tr><tr><td>信通电子</td><td>001388</td><td>1.02 亿</td><td>2.53%</td></tr><tr><td>优彩资源</td><td>002998</td><td>162.50 万</td><td>0.07%</td></tr><tr><td>欧普照明</td><td>603515</td><td>79.05 万</td><td>0.01%</td></tr></tbody></table></div>
+<p>吉大正元是 12-31 的 3 板网安龙头，解禁 5.91%，与题材高位分歧叠在同一天，优先级最高。首发原股东限售解禁占比高的智翔金泰、明阳电气、天广实、仁信新材、金杨精密、达利凯普、裕太微同样要留意减持压力。</p>
+<p class="k">3. 停复牌与退市排雷</p>
+<ul><li>山鹰国际（600567）1 月 4 日开市起停牌，不进退市整理期；上交所将在停牌之日起 5 个交易日内发出拟终止上市事先告知书，公告终止上市决定之日后 5 个交易日内摘牌。要约收购期限仍至 2 月 1 日，预受要约已超预定数量 4.48 倍，按比例收购。</li><li>＊ST瑞茂（600180）、＊ST东珠（603359）1 月 8 日终止上市暨摘牌，不进退市整理期。</li><li>＊ST亿晶（600537）0.21 元连续 17 日低于 1 元且市值 2.49 亿连续 7 日低于 5 亿，若 1 月 4 日至 6 日无法收复 1 元，将触及面值退市。绿地控股（600606）0.54 元连续 10 日、栖霞建设（600533）0.96 元首次破面值，计数从 1 月 4 日起继续。重庆钢铁（601005）新一轮面值计数中。</li><li>三安光电（600703）控股股东预重整且股份司法冻结，看 1 月 4 日股权与控制权风险的定价。＊ST瑞和（002620）12-31 复牌跌停，重整计划执行完毕但净资产为负的退市风险警示未撤销。</li></ul>
+<p class="k">4. 后续事件日历</p>
+<ul><li>1 月 6 日：CES 2027 国际消费电子展举办（腾讯自选股 1 月财经日历）。</li><li>1 月 8 日：＊ST瑞茂、＊ST东珠摘牌。</li><li>1 月 18 日：国民经济运行情况发布会，中国四季度与全年 GDP 数据公布。</li><li>1 月 26 日至 27 日：美联储下一次货币政策会议（新华社口径）。</li><li>1 月底：2026 年年报预告密集披露窗口，净资产为负、连续亏损与营收低于 3 亿元的退市风险股进入验证期。</li></ul>
+
+</article>
+</div></div>
+<footer class="foot"><div class="wrap">
+  <span>数据口径：沪深A股全市场 · 红涨绿跌 · 收盘数据</span>
+  <span>每日收盘后自动生成</span>
+</div></footer>
+</body></html>
